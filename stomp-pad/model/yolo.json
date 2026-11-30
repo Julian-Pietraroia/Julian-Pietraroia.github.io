@@ -1,0 +1,9 @@
+{
+ "file": "board-yolo.onnx",
+ "imgsz": 320,
+ "boardClasses": [
+  0
+ ],
+ "conf": 0.25,
+ "version": "yolov8n-seg-topdown-synth-1"
+}
