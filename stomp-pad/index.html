@@ -952,13 +952,14 @@ function runDetect(seedImg) {
       r = PadCore.detectBoard(d.data, c.width, c.height, seedImg ? [seedImg[0] * sc, seedImg[1] * sc] : null, { mask });
       if (r && r.method === 'model' && fromYolo) r.method = 'yolo';
       // The YOLO mask finds the right object but its edges are coarse (bindings bulge it out),
-      // which inflates the waist. If the colour detector's outline sits on the same board,
+      // which inflates the waist. If the colour detector's outline sits on the same board
+      // (80%+ of it inside the mask, IoU 0.5+, since the mask is loose at the tips),
       // trust its edges and keep YOLO as the judge of which object is the board.
       if (r && fromYolo) {
         const rc = PadCore.detectBoard(d.data, c.width, c.height, null, { mask: null });
         if (rc) {
           const ov = outlineVsMask(rc.outline, mask, c.width, c.height);
-          if (ov.inside >= 0.9 && ov.iou >= 0.55) { r = rc; r.method = 'yolo+colour'; }
+          if (ov.inside >= 0.8 && ov.iou >= 0.5) { r = rc; r.method = 'yolo+colour'; }
         }
       }
     } catch (e) { console.error(e); }
