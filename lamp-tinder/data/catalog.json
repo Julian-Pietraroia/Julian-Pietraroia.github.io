@@ -1,6 +1,6 @@
 {
 "usd_to_cad": 1.38,
-"built": "2026-12-15",
+"built": "2026-12-21",
 "products": [
 {
 "id": "montreallighting-9215569658046",
@@ -469,19 +469,6 @@
 "price_cad": 937,
 "type": "arm",
 "category": "Table Lamps"
-},
-{
-"id": "hutk-8998871466213",
-"store": "HUTK",
-"brand": "Flos",
-"name": "Bellhop Glass Table Lamp",
-"url": "https://hutk.ca/products/bellhop-glass-table-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0247/1772/1680/files/Screenshot2024-11-07at10.57.59AM.png?v=1756238853",
-"price": 1680.0,
-"currency": "CAD",
-"price_cad": 1680,
-"type": "table",
-"category": ""
 },
 {
 "id": "montreallighting-9168513073342",
@@ -2811,6 +2798,19 @@
 "category": "Table Lamps"
 },
 {
+"id": "hutk-8998871466213",
+"store": "HUTK",
+"brand": "Flos",
+"name": "Bellhop Glass Table Lamp",
+"url": "https://hutk.ca/products/bellhop-glass-table-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0247/1772/1680/files/Screenshot2024-11-07at10.57.59AM.png?v=1756238853",
+"price": 1680.0,
+"currency": "CAD",
+"price_cad": 1680,
+"type": "table",
+"category": ""
+},
+{
 "id": "hutk-15529932980453",
 "store": "HUTK",
 "brand": "Muuto",
@@ -2835,32 +2835,6 @@
 "price_cad": 350,
 "type": "table",
 "category": ""
-},
-{
-"id": "aplusr-7603481083962",
-"store": "A+R",
-"brand": "Tom Dixon",
-"name": "Flare Pendant",
-"url": "https://aplusrstore.com/products/tom-dixon-flare-pendant",
-"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/Flare_Pendant_1.jpg?v=1791979075",
-"price": 515.0,
-"currency": "USD",
-"price_cad": 711,
-"type": "pendant",
-"category": "Ceiling + Pendant Lights"
-},
-{
-"id": "aplusr-7602866389050",
-"store": "A+R",
-"brand": "Anglepoise",
-"name": "Original 315 Desk Lamp",
-"url": "https://aplusrstore.com/products/anglepoise-original-315-desk-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/Original_315_Desk_Lamp_01.jpg?v=1790251345",
-"price": 360.0,
-"currency": "USD",
-"price_cad": 497,
-"type": "arm",
-"category": "Table + Task Lamps"
 },
 {
 "id": "hutk-15474878972133",
@@ -2913,19 +2887,6 @@
 "price_cad": 689,
 "type": "arm",
 "category": ""
-},
-{
-"id": "illuminee-8178405376078",
-"store": "Illuminee",
-"brand": "Louis Poulsen",
-"name": "Panthella 400 Floor Lamp",
-"url": "https://www.illuminee.com/products/panthella-400-floor-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-louis-poulsen-panthella-400-floor-lamp-on.png?v=1793231707",
-"price": 1010.0,
-"currency": "USD",
-"price_cad": 1394,
-"type": "floor",
-"category": "Floor Lamp"
 },
 {
 "id": "hutk-9719234560229",
@@ -3136,19 +3097,6 @@
 "category": ""
 },
 {
-"id": "illuminee-7587911401550",
-"store": "Illuminee",
-"brand": "Blu Dot",
-"name": "Filter Table Lamp",
-"url": "https://www.illuminee.com/products/filter-table-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-blu-dot-filter-table-light-oxblood.png?v=1756454542",
-"price": 450.0,
-"currency": "USD",
-"price_cad": 621,
-"type": "table",
-"category": "Table Lamp"
-},
-{
 "id": "hutk-9590678257893",
 "store": "HUTK",
 "brand": "Anony",
@@ -3238,19 +3186,6 @@
 "price_cad": 2055,
 "type": "floor",
 "category": ""
-},
-{
-"id": "illuminee-7600826581070",
-"store": "Illuminee",
-"brand": "Blu Dot",
-"name": "Bully Table Lamp",
-"url": "https://www.illuminee.com/products/bully-table-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-blu-dot-bully-table-lamp.png?v=1756454428",
-"price": 695.0,
-"currency": "USD",
-"price_cad": 959,
-"type": "table",
-"category": "Table Lamp"
 },
 {
 "id": "hutk-4261260099664",
@@ -3628,19 +3563,6 @@
 "price_cad": 2075,
 "type": "table",
 "category": ""
-},
-{
-"id": "aplusr-7412214005818",
-"store": "A+R",
-"brand": "Tom Dixon",
-"name": "Pose Pendant",
-"url": "https://aplusrstore.com/products/tom-dixon-pose-pendant",
-"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/Pose_Pendant_01.jpg?v=1795850627",
-"price": 555.0,
-"currency": "USD",
-"price_cad": 766,
-"type": "pendant",
-"category": "Ceiling + Pendant Lights"
 },
 {
 "id": "hutk-8321390674149",
@@ -4163,19 +4085,6 @@
 "category": ""
 },
 {
-"id": "illuminee-6977566441550",
-"store": "Illuminee",
-"brand": "Moooi",
-"name": "NR2 Floor Lamp",
-"url": "https://www.illuminee.com/products/nr2-floor-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-moooi-nr2-floor-lamp-white.png?v=1758515858",
-"price": 2480.0,
-"currency": "USD",
-"price_cad": 3422,
-"type": "floor",
-"category": "Floor Lamp"
-},
-{
 "id": "hutk-9130230153445",
 "store": "HUTK",
 "brand": "Audo",
@@ -4317,19 +4226,6 @@
 "price_cad": 1225,
 "type": "pendant",
 "category": ""
-},
-{
-"id": "illuminee-8179896287310",
-"store": "Illuminee",
-"brand": "Flos",
-"name": "Chiara Floor Lamp",
-"url": "https://www.illuminee.com/products/chiara-floor-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-flos-chiara-floor-lamp-angle.png?v=1793296953",
-"price": 3625.0,
-"currency": "USD",
-"price_cad": 5002,
-"type": "floor",
-"category": "Floor Lamp"
 },
 {
 "id": "hutk-8255802343653",
@@ -5125,19 +5021,6 @@
 "category": ""
 },
 {
-"id": "aplusr-7107650388026",
-"store": "A+R",
-"brand": "Louis Poulsen",
-"name": "Patera Pendant",
-"url": "https://aplusrstore.com/products/louis-poulsen-patera-pendant",
-"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/9935_24136_Patera-900-01C-2-5-91647_49349c45-c2ef-4c04-a59a-556fdc3.jpg?v=1782816650",
-"price": 1260.0,
-"currency": "USD",
-"price_cad": 1739,
-"type": "pendant",
-"category": "Ceiling + Pendant Lights"
-},
-{
 "id": "hutk-4770401681488",
 "store": "HUTK",
 "brand": "Anglepoise",
@@ -5409,19 +5292,6 @@
 "price_cad": 1085,
 "type": "pendant",
 "category": ""
-},
-{
-"id": "illuminee-7582114316366",
-"store": "Illuminee",
-"brand": "Flos",
-"name": "Arco Floor Lamp",
-"url": "https://www.illuminee.com/products/arco-floor-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-flos-arco-floor-lamp.png?v=1754307998",
-"price": 4095.0,
-"currency": "USD",
-"price_cad": 5651,
-"type": "floor",
-"category": "Floor Lamp"
 },
 {
 "id": "hutk-7726402240741",
@@ -9584,19 +9454,6 @@
 "category": "Pendant"
 },
 {
-"id": "luluandgeorgia-8138100801635",
-"store": "Lulu and Georgia",
-"brand": "",
-"name": "Cooper Table Lamp",
-"url": "https://www.luluandgeorgia.com/products/cooper-table-lamp",
-"image": "https://cdn.shopify.com/s/files/1/0299/2822/6915/files/Lulu-and-Georgia_DG2689.03_Product.jpg?v=1792443575",
-"price": 298.0,
-"currency": "USD",
-"price_cad": 411,
-"type": "table",
-"category": "Lighting"
-},
-{
 "id": "schoolhouse-9381437341848",
 "store": "Schoolhouse",
 "brand": "",
@@ -9725,6 +9582,58 @@
 "price_cad": 1379,
 "type": "pendant",
 "category": "Pendant"
+},
+{
+"id": "aplusr-7603481083962",
+"store": "A+R",
+"brand": "Tom Dixon",
+"name": "Flare Pendant",
+"url": "https://aplusrstore.com/products/tom-dixon-flare-pendant",
+"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/Flare_Pendant_1.jpg?v=1791979075",
+"price": 515.0,
+"currency": "USD",
+"price_cad": 711,
+"type": "pendant",
+"category": "Ceiling + Pendant Lights"
+},
+{
+"id": "aplusr-7602866389050",
+"store": "A+R",
+"brand": "Anglepoise",
+"name": "Original 315 Desk Lamp",
+"url": "https://aplusrstore.com/products/anglepoise-original-315-desk-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/Original_315_Desk_Lamp_01.jpg?v=1790251345",
+"price": 360.0,
+"currency": "USD",
+"price_cad": 497,
+"type": "arm",
+"category": "Table + Task Lamps"
+},
+{
+"id": "aplusr-7412214005818",
+"store": "A+R",
+"brand": "Tom Dixon",
+"name": "Pose Pendant",
+"url": "https://aplusrstore.com/products/tom-dixon-pose-pendant",
+"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/Pose_Pendant_01.jpg?v=1795850627",
+"price": 555.0,
+"currency": "USD",
+"price_cad": 766,
+"type": "pendant",
+"category": "Ceiling + Pendant Lights"
+},
+{
+"id": "aplusr-7107650388026",
+"store": "A+R",
+"brand": "Louis Poulsen",
+"name": "Patera Pendant",
+"url": "https://aplusrstore.com/products/louis-poulsen-patera-pendant",
+"image": "https://cdn.shopify.com/s/files/1/0012/2005/1002/files/9935_24136_Patera-900-01C-2-5-91647_49349c45-c2ef-4c04-a59a-556fdc3.jpg?v=1782816650",
+"price": 1260.0,
+"currency": "USD",
+"price_cad": 1739,
+"type": "pendant",
+"category": "Ceiling + Pendant Lights"
 },
 {
 "id": "aplusr-7704603721786",
@@ -12509,6 +12418,84 @@
 "category": "Ceiling + Pendant Lights"
 },
 {
+"id": "illuminee-8178405376078",
+"store": "Illuminee",
+"brand": "Louis Poulsen",
+"name": "Panthella 400 Floor Lamp",
+"url": "https://www.illuminee.com/products/panthella-400-floor-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-louis-poulsen-panthella-400-floor-lamp-on.png?v=1793231707",
+"price": 1010.0,
+"currency": "USD",
+"price_cad": 1394,
+"type": "floor",
+"category": "Floor Lamp"
+},
+{
+"id": "illuminee-7587911401550",
+"store": "Illuminee",
+"brand": "Blu Dot",
+"name": "Filter Table Lamp",
+"url": "https://www.illuminee.com/products/filter-table-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-blu-dot-filter-table-light-oxblood.png?v=1756454542",
+"price": 450.0,
+"currency": "USD",
+"price_cad": 621,
+"type": "table",
+"category": "Table Lamp"
+},
+{
+"id": "illuminee-7600826581070",
+"store": "Illuminee",
+"brand": "Blu Dot",
+"name": "Bully Table Lamp",
+"url": "https://www.illuminee.com/products/bully-table-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-blu-dot-bully-table-lamp.png?v=1756454428",
+"price": 695.0,
+"currency": "USD",
+"price_cad": 959,
+"type": "table",
+"category": "Table Lamp"
+},
+{
+"id": "illuminee-6977566441550",
+"store": "Illuminee",
+"brand": "Moooi",
+"name": "NR2 Floor Lamp",
+"url": "https://www.illuminee.com/products/nr2-floor-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-moooi-nr2-floor-lamp-white.png?v=1758515858",
+"price": 2480.0,
+"currency": "USD",
+"price_cad": 3422,
+"type": "floor",
+"category": "Floor Lamp"
+},
+{
+"id": "illuminee-8179896287310",
+"store": "Illuminee",
+"brand": "Flos",
+"name": "Chiara Floor Lamp",
+"url": "https://www.illuminee.com/products/chiara-floor-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-flos-chiara-floor-lamp-angle.png?v=1793296953",
+"price": 3625.0,
+"currency": "USD",
+"price_cad": 5002,
+"type": "floor",
+"category": "Floor Lamp"
+},
+{
+"id": "illuminee-7582114316366",
+"store": "Illuminee",
+"brand": "Flos",
+"name": "Arco Floor Lamp",
+"url": "https://www.illuminee.com/products/arco-floor-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0292/7099/9118/files/illuminee-flos-arco-floor-lamp.png?v=1754307998",
+"price": 4095.0,
+"currency": "USD",
+"price_cad": 5651,
+"type": "floor",
+"category": "Floor Lamp"
+},
+{
 "id": "illuminee-8365617217614",
 "store": "Illuminee",
 "brand": "Original BTC",
@@ -14938,6 +14925,19 @@
 "price_cad": 1518,
 "type": "pendant",
 "category": "Pendant Light"
+},
+{
+"id": "luluandgeorgia-8138100801635",
+"store": "Lulu and Georgia",
+"brand": "",
+"name": "Cooper Table Lamp",
+"url": "https://www.luluandgeorgia.com/products/cooper-table-lamp",
+"image": "https://cdn.shopify.com/s/files/1/0299/2822/6915/files/Lulu-and-Georgia_DG2689.03_Product.jpg?v=1792443575",
+"price": 298.0,
+"currency": "USD",
+"price_cad": 411,
+"type": "table",
+"category": "Lighting"
 },
 {
 "id": "luluandgeorgia-15504213409891",
@@ -17859,18 +17859,6 @@
 "type": "table"
 },
 {
-"id": "ikea-s29385686",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ringsta / Skaftet table lamp",
-"url": "https://www.ikea.com/ca/en/p/ringsta-skaftet-table-lamp-white-brass-s29385686/",
-"image": "https://www.ikea.com/ca/en/images/products/ringsta-skaftet-table-lamp-white-brass__0856872_pe780843_s5.jpg",
-"price": 32.99,
-"currency": "CAD",
-"price_cad": 33,
-"type": "table"
-},
-{
 "id": "ikea-60591655",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -17883,39 +17871,15 @@
 "type": "table"
 },
 {
-"id": "ikea-80358019",
+"id": "ikea-s29385686",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Tokabo table lamp",
-"url": "https://www.ikea.com/ca/en/p/tokabo-table-lamp-glass-opal-white-80358019/",
-"image": "https://www.ikea.com/ca/en/images/products/tokabo-table-lamp-glass-opal-white__0714489_pe730101_s5.jpg",
-"price": 14.99,
+"name": "Ringsta / Skaftet table lamp",
+"url": "https://www.ikea.com/ca/en/p/ringsta-skaftet-table-lamp-white-brass-s29385686/",
+"image": "https://www.ikea.com/ca/en/images/products/ringsta-skaftet-table-lamp-white-brass__0856872_pe780843_s5.jpg",
+"price": 32.99,
 "currency": "CAD",
-"price_cad": 15,
-"type": "table"
-},
-{
-"id": "ikea-40601274",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Halgatt table lamp",
-"url": "https://www.ikea.com/ca/en/p/halgatt-table-lamp-dimmable-white-white-ceramic-40601274/",
-"image": "https://www.ikea.com/ca/en/images/products/halgatt-table-lamp-dimmable-white-white-ceramic__1429908_pe981980_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "table"
-},
-{
-"id": "ikea-00404987",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Dejsa table lamp",
-"url": "https://www.ikea.com/ca/en/p/dejsa-table-lamp-beige-opal-white-glass-00404987/",
-"image": "https://www.ikea.com/ca/en/images/products/dejsa-table-lamp-beige-opal-white-glass__0967540_pe810183_s5.jpg",
-"price": 59.99,
-"currency": "CAD",
-"price_cad": 60,
+"price_cad": 33,
 "type": "table"
 },
 {
@@ -17931,15 +17895,39 @@
 "type": "table"
 },
 {
-"id": "ikea-10464283",
+"id": "ikea-40601274",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Solklint table lamp",
-"url": "https://www.ikea.com/ca/en/p/solklint-table-lamp-brass-gray-clear-glass-10464283/",
-"image": "https://www.ikea.com/ca/en/images/products/solklint-table-lamp-brass-gray-clear-glass__0842257_pe781832_s5.jpg",
-"price": 34.99,
+"name": "Halgatt table lamp",
+"url": "https://www.ikea.com/ca/en/p/halgatt-table-lamp-dimmable-white-white-ceramic-40601274/",
+"image": "https://www.ikea.com/ca/en/images/products/halgatt-table-lamp-dimmable-white-white-ceramic__1429908_pe981980_s5.jpg",
+"price": 49.99,
 "currency": "CAD",
-"price_cad": 35,
+"price_cad": 50,
+"type": "table"
+},
+{
+"id": "ikea-80358019",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Tokabo table lamp",
+"url": "https://www.ikea.com/ca/en/p/tokabo-table-lamp-glass-opal-white-80358019/",
+"image": "https://www.ikea.com/ca/en/images/products/tokabo-table-lamp-glass-opal-white__0714489_pe730101_s5.jpg",
+"price": 14.99,
+"currency": "CAD",
+"price_cad": 15,
+"type": "table"
+},
+{
+"id": "ikea-00404987",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Dejsa table lamp",
+"url": "https://www.ikea.com/ca/en/p/dejsa-table-lamp-beige-opal-white-glass-00404987/",
+"image": "https://www.ikea.com/ca/en/images/products/dejsa-table-lamp-beige-opal-white-glass__0967540_pe810183_s5.jpg",
+"price": 59.99,
+"currency": "CAD",
+"price_cad": 60,
 "type": "table"
 },
 {
@@ -17955,6 +17943,18 @@
 "type": "table"
 },
 {
+"id": "ikea-10464283",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Solklint table lamp",
+"url": "https://www.ikea.com/ca/en/p/solklint-table-lamp-brass-gray-clear-glass-10464283/",
+"image": "https://www.ikea.com/ca/en/images/products/solklint-table-lamp-brass-gray-clear-glass__0842257_pe781832_s5.jpg",
+"price": 34.99,
+"currency": "CAD",
+"price_cad": 35,
+"type": "table"
+},
+{
 "id": "ikea-20459846",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -17964,18 +17964,6 @@
 "price": 89.0,
 "currency": "CAD",
 "price_cad": 89,
-"type": "table"
-},
-{
-"id": "ikea-50601240",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Varptross table lamp",
-"url": "https://www.ikea.com/ca/en/p/varptross-table-lamp-bamboo-50601240/",
-"image": "https://www.ikea.com/ca/en/images/products/varptross-table-lamp-bamboo__1509490_pe1009729_s5.jpg",
-"price": 39.99,
-"currency": "CAD",
-"price_cad": 40,
 "type": "table"
 },
 {
@@ -17989,6 +17977,18 @@
 "currency": "CAD",
 "price_cad": 30,
 "type": "arm"
+},
+{
+"id": "ikea-50601240",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Varptross table lamp",
+"url": "https://www.ikea.com/ca/en/p/varptross-table-lamp-bamboo-50601240/",
+"image": "https://www.ikea.com/ca/en/images/products/varptross-table-lamp-bamboo__1509490_pe1009729_s5.jpg",
+"price": 39.99,
+"currency": "CAD",
+"price_cad": 40,
+"type": "table"
 },
 {
 "id": "ikea-60518410",
@@ -18015,18 +18015,6 @@
 "type": "table"
 },
 {
-"id": "ikea-10373221",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Gr\u00f6n\u00f6 table lamp",
-"url": "https://www.ikea.com/ca/en/p/groenoe-table-lamp-frosted-glass-white-10373221/",
-"image": "https://www.ikea.com/ca/en/images/products/groenoe-table-lamp-frosted-glass-white__0609359_pe684477_s5.jpg",
-"price": 12.99,
-"currency": "CAD",
-"price_cad": 13,
-"type": "table"
-},
-{
 "id": "ikea-80520935",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18036,6 +18024,18 @@
 "price": 19.99,
 "currency": "CAD",
 "price_cad": 20,
+"type": "table"
+},
+{
+"id": "ikea-10373221",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Gr\u00f6n\u00f6 table lamp",
+"url": "https://www.ikea.com/ca/en/p/groenoe-table-lamp-frosted-glass-white-10373221/",
+"image": "https://www.ikea.com/ca/en/images/products/groenoe-table-lamp-frosted-glass-white__0609359_pe684477_s5.jpg",
+"price": 12.99,
+"currency": "CAD",
+"price_cad": 13,
 "type": "table"
 },
 {
@@ -18123,30 +18123,6 @@
 "type": "table"
 },
 {
-"id": "ikea-60146764",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Fors\u00e5 work lamp",
-"url": "https://www.ikea.com/ca/en/p/forsa-work-lamp-nickel-plated-60146764/",
-"image": "https://www.ikea.com/ca/en/images/products/forsa-work-lamp-nickel-plated__0121576_pe278160_s5.jpg",
-"price": 34.99,
-"currency": "CAD",
-"price_cad": 35,
-"type": "arm"
-},
-{
-"id": "ikea-50613506",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Gennaker table lamp",
-"url": "https://www.ikea.com/ca/en/p/gennaker-table-lamp-white-50613506/",
-"image": "https://www.ikea.com/ca/en/images/products/gennaker-table-lamp-white__1495746_pe1005123_s5.jpg",
-"price": 7.99,
-"currency": "CAD",
-"price_cad": 8,
-"type": "table"
-},
-{
 "id": "ikea-90524462",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18168,6 +18144,18 @@
 "price": 49.99,
 "currency": "CAD",
 "price_cad": 50,
+"type": "arm"
+},
+{
+"id": "ikea-60146764",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Fors\u00e5 work lamp",
+"url": "https://www.ikea.com/ca/en/p/forsa-work-lamp-nickel-plated-60146764/",
+"image": "https://www.ikea.com/ca/en/images/products/forsa-work-lamp-nickel-plated__0121576_pe278160_s5.jpg",
+"price": 34.99,
+"currency": "CAD",
+"price_cad": 35,
 "type": "arm"
 },
 {
@@ -18195,15 +18183,27 @@
 "type": "table"
 },
 {
-"id": "ikea-50597785",
+"id": "ikea-10516786",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Tv\u00e5mastad led portable lamp",
-"url": "https://www.ikea.com/ca/en/p/tvamastad-led-portable-lamp-battery-operated-brass-opal-white-glass-50597785/",
-"image": "https://www.ikea.com/ca/en/images/products/tvamastad-led-portable-lamp-battery-operated-brass-opal-white-glass__1395846_pe967129_s5.jpg",
-"price": 29.99,
+"name": "Skurup work lamp",
+"url": "https://www.ikea.com/ca/en/p/skurup-work-lamp-black-10516786/",
+"image": "https://www.ikea.com/ca/en/images/products/skurup-work-lamp-black__1019457_pe831378_s5.jpg",
+"price": 19.99,
 "currency": "CAD",
-"price_cad": 30,
+"price_cad": 20,
+"type": "arm"
+},
+{
+"id": "ikea-50613506",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Gennaker table lamp",
+"url": "https://www.ikea.com/ca/en/p/gennaker-table-lamp-white-50613506/",
+"image": "https://www.ikea.com/ca/en/images/products/gennaker-table-lamp-white__1495746_pe1005123_s5.jpg",
+"price": 7.99,
+"currency": "CAD",
+"price_cad": 8,
 "type": "table"
 },
 {
@@ -18219,16 +18219,16 @@
 "type": "table"
 },
 {
-"id": "ikea-10516786",
+"id": "ikea-50597785",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Skurup work lamp",
-"url": "https://www.ikea.com/ca/en/p/skurup-work-lamp-black-10516786/",
-"image": "https://www.ikea.com/ca/en/images/products/skurup-work-lamp-black__1019457_pe831378_s5.jpg",
-"price": 19.99,
+"name": "Tv\u00e5mastad led portable lamp",
+"url": "https://www.ikea.com/ca/en/p/tvamastad-led-portable-lamp-battery-operated-brass-opal-white-glass-50597785/",
+"image": "https://www.ikea.com/ca/en/images/products/tvamastad-led-portable-lamp-battery-operated-brass-opal-white-glass__1395846_pe967129_s5.jpg",
+"price": 29.99,
 "currency": "CAD",
-"price_cad": 20,
-"type": "arm"
+"price_cad": 30,
+"type": "table"
 },
 {
 "id": "ikea-80605294",
@@ -18243,52 +18243,16 @@
 "type": "table"
 },
 {
-"id": "ikea-20628019",
+"id": "ikea-20355434",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Solskur led table lamp",
-"url": "https://www.ikea.com/ca/en/p/solskur-led-table-lamp-light-blue-nickel-plated-20628019/",
-"image": "https://www.ikea.com/ca/en/images/products/solskur-led-table-lamp-light-blue-nickel-plated__1543954_pe1019002_s5.jpg",
-"price": 39.99,
+"name": "Tertial work lamp",
+"url": "https://www.ikea.com/ca/en/p/tertial-work-lamp-dark-gray-20355434/",
+"image": "https://www.ikea.com/ca/en/images/products/tertial-work-lamp-dark-gray__0609306_pe684440_s5.jpg",
+"price": 19.99,
 "currency": "CAD",
-"price_cad": 40,
-"type": "table"
-},
-{
-"id": "ikea-90601304",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Vindkraft table lamp",
-"url": "https://www.ikea.com/ca/en/p/vindkraft-table-lamp-white-moulded-paper-pulp-90601304/",
-"image": "https://www.ikea.com/ca/en/images/products/vindkraft-table-lamp-white-moulded-paper-pulp__1441326_pe986319_s5.jpg",
-"price": 39.99,
-"currency": "CAD",
-"price_cad": 40,
-"type": "table"
-},
-{
-"id": "ikea-00462675",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Markfrost table lamp",
-"url": "https://www.ikea.com/ca/en/p/markfrost-table-lamp-marble-black-00462675/",
-"image": "https://www.ikea.com/ca/en/images/products/markfrost-table-lamp-marble-black__0783961_pe761588_s5.jpg",
-"price": 29.99,
-"currency": "CAD",
-"price_cad": 30,
-"type": "table"
-},
-{
-"id": "ikea-20608554",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ikea Ps 2026 led portable lamp",
-"url": "https://www.ikea.com/ca/en/p/ikea-ps-2026-led-portable-lamp-battery-operated-dimmable-red-light-blue-20608554/",
-"image": "https://www.ikea.com/ca/en/images/products/ikea-ps-2026-led-portable-lamp-battery-operated-dimmable-red-light-blue__1482080_pe1000805_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "table"
+"price_cad": 20,
+"type": "arm"
 },
 {
 "id": "ikea-80624301",
@@ -18303,27 +18267,15 @@
 "type": "arm"
 },
 {
-"id": "ikea-20355434",
+"id": "ikea-20628019",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Tertial work lamp",
-"url": "https://www.ikea.com/ca/en/p/tertial-work-lamp-dark-gray-20355434/",
-"image": "https://www.ikea.com/ca/en/images/products/tertial-work-lamp-dark-gray__0609306_pe684440_s5.jpg",
-"price": 19.99,
+"name": "Solskur led table lamp",
+"url": "https://www.ikea.com/ca/en/p/solskur-led-table-lamp-light-blue-nickel-plated-20628019/",
+"image": "https://www.ikea.com/ca/en/images/products/solskur-led-table-lamp-light-blue-nickel-plated__1543954_pe1019002_s5.jpg",
+"price": 39.99,
 "currency": "CAD",
-"price_cad": 20,
-"type": "arm"
-},
-{
-"id": "ikea-90510403",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Isk\u00e4rna led table lamp",
-"url": "https://www.ikea.com/ca/en/p/iskaerna-led-table-lamp-multicolor-90510403/",
-"image": "https://www.ikea.com/ca/en/images/products/iskaerna-led-table-lamp-multicolor__1010154_pe828872_s5.jpg",
-"price": 34.99,
-"currency": "CAD",
-"price_cad": 35,
+"price_cad": 40,
 "type": "table"
 },
 {
@@ -18339,16 +18291,52 @@
 "type": "table"
 },
 {
-"id": "ikea-80552318",
+"id": "ikea-90601304",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Flottilj desk lamp",
-"url": "https://www.ikea.com/ca/en/p/flottilj-desk-lamp-beige-80552318/",
-"image": "https://www.ikea.com/ca/en/images/products/flottilj-desk-lamp-beige__1177509_pe895347_s5.jpg",
-"price": 9.99,
+"name": "Vindkraft table lamp",
+"url": "https://www.ikea.com/ca/en/p/vindkraft-table-lamp-white-moulded-paper-pulp-90601304/",
+"image": "https://www.ikea.com/ca/en/images/products/vindkraft-table-lamp-white-moulded-paper-pulp__1441326_pe986319_s5.jpg",
+"price": 39.99,
 "currency": "CAD",
-"price_cad": 10,
-"type": "arm"
+"price_cad": 40,
+"type": "table"
+},
+{
+"id": "ikea-20608554",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ikea Ps 2026 led portable lamp",
+"url": "https://www.ikea.com/ca/en/p/ikea-ps-2026-led-portable-lamp-battery-operated-dimmable-red-light-blue-20608554/",
+"image": "https://www.ikea.com/ca/en/images/products/ikea-ps-2026-led-portable-lamp-battery-operated-dimmable-red-light-blue__1482080_pe1000805_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "table"
+},
+{
+"id": "ikea-00462675",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Markfrost table lamp",
+"url": "https://www.ikea.com/ca/en/p/markfrost-table-lamp-marble-black-00462675/",
+"image": "https://www.ikea.com/ca/en/images/products/markfrost-table-lamp-marble-black__0783961_pe761588_s5.jpg",
+"price": 29.99,
+"currency": "CAD",
+"price_cad": 30,
+"type": "table"
+},
+{
+"id": "ikea-90510403",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Isk\u00e4rna led table lamp",
+"url": "https://www.ikea.com/ca/en/p/iskaerna-led-table-lamp-multicolor-90510403/",
+"image": "https://www.ikea.com/ca/en/images/products/iskaerna-led-table-lamp-multicolor__1010154_pe828872_s5.jpg",
+"price": 34.99,
+"currency": "CAD",
+"price_cad": 35,
+"type": "table"
 },
 {
 "id": "ikea-90487756",
@@ -18363,6 +18351,30 @@
 "type": "table"
 },
 {
+"id": "ikea-80552318",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Flottilj desk lamp",
+"url": "https://www.ikea.com/ca/en/p/flottilj-desk-lamp-beige-80552318/",
+"image": "https://www.ikea.com/ca/en/images/products/flottilj-desk-lamp-beige__1177509_pe895347_s5.jpg",
+"price": 9.99,
+"currency": "CAD",
+"price_cad": 10,
+"type": "arm"
+},
+{
+"id": "ikea-20449895",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "N\u00e4vlinge led clamp spotlight",
+"url": "https://www.ikea.com/ca/en/p/naevlinge-led-clamp-spotlight-white-20449895/",
+"image": "https://www.ikea.com/ca/en/images/products/naevlinge-led-clamp-spotlight-white__0710474_pe727575_s5.jpg",
+"price": 19.99,
+"currency": "CAD",
+"price_cad": 20,
+"type": "arm"
+},
+{
 "id": "ikea-40594612",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18372,6 +18384,42 @@
 "price": 19.99,
 "currency": "CAD",
 "price_cad": 20,
+"type": "table"
+},
+{
+"id": "ikea-30576251",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "\u00c5skmuller table lamp",
+"url": "https://www.ikea.com/ca/en/p/askmuller-table-lamp-dimmable-light-gray-30576251/",
+"image": "https://www.ikea.com/ca/en/images/products/askmuller-table-lamp-dimmable-light-gray__1299815_pe936785_s5.jpg",
+"price": 19.99,
+"currency": "CAD",
+"price_cad": 20,
+"type": "table"
+},
+{
+"id": "ikea-40434666",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Skaftet table lamp base",
+"url": "https://www.ikea.com/ca/en/p/skaftet-table-lamp-base-brass-color-40434666/",
+"image": "https://www.ikea.com/ca/en/images/products/skaftet-table-lamp-base-brass-color__0663969_pe712567_s5.jpg",
+"price": 25.0,
+"currency": "CAD",
+"price_cad": 25,
+"type": "table"
+},
+{
+"id": "ikea-10423023",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Pelarboj led table lamp",
+"url": "https://www.ikea.com/ca/en/p/pelarboj-led-table-lamp-multicolor-10423023/",
+"image": "https://www.ikea.com/ca/en/images/products/pelarboj-led-table-lamp-multicolor__0689134_pe722837_s5.jpg",
+"price": 39.99,
+"currency": "CAD",
+"price_cad": 40,
 "type": "table"
 },
 {
@@ -18399,42 +18447,6 @@
 "type": "table"
 },
 {
-"id": "ikea-40434666",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Skaftet table lamp base",
-"url": "https://www.ikea.com/ca/en/p/skaftet-table-lamp-base-brass-color-40434666/",
-"image": "https://www.ikea.com/ca/en/images/products/skaftet-table-lamp-base-brass-color__0663969_pe712567_s5.jpg",
-"price": 25.0,
-"currency": "CAD",
-"price_cad": 25,
-"type": "table"
-},
-{
-"id": "ikea-20449895",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "N\u00e4vlinge led clamp spotlight",
-"url": "https://www.ikea.com/ca/en/p/naevlinge-led-clamp-spotlight-white-20449895/",
-"image": "https://www.ikea.com/ca/en/images/products/naevlinge-led-clamp-spotlight-white__0710474_pe727575_s5.jpg",
-"price": 19.99,
-"currency": "CAD",
-"price_cad": 20,
-"type": "arm"
-},
-{
-"id": "ikea-10423023",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Pelarboj led table lamp",
-"url": "https://www.ikea.com/ca/en/p/pelarboj-led-table-lamp-multicolor-10423023/",
-"image": "https://www.ikea.com/ca/en/images/products/pelarboj-led-table-lamp-multicolor__0689134_pe722837_s5.jpg",
-"price": 39.99,
-"currency": "CAD",
-"price_cad": 40,
-"type": "table"
-},
-{
 "id": "ikea-60333195",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18459,15 +18471,15 @@
 "type": "table"
 },
 {
-"id": "ikea-00595656",
+"id": "ikea-40477750",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Sj\u00f6makt desk lamp",
-"url": "https://www.ikea.com/ca/en/p/sjoemakt-desk-lamp-beige-ash-00595656/",
-"image": "https://www.ikea.com/ca/en/images/products/sjoemakt-desk-lamp-beige-ash__1441718_pe986475_s5.jpg",
-"price": 49.99,
+"name": "Nym\u00e5ne work lamp with wireless charging",
+"url": "https://www.ikea.com/ca/en/p/nymane-work-lamp-with-wireless-charging-anthracite-40477750/",
+"image": "https://www.ikea.com/ca/en/images/products/nymane-work-lamp-with-wireless-charging-anthracite__0991757_pe819571_s5.jpg",
+"price": 79.99,
 "currency": "CAD",
-"price_cad": 50,
+"price_cad": 80,
 "type": "arm"
 },
 {
@@ -18495,6 +18507,18 @@
 "type": "arm"
 },
 {
+"id": "ikea-00595656",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Sj\u00f6makt desk lamp",
+"url": "https://www.ikea.com/ca/en/p/sjoemakt-desk-lamp-beige-ash-00595656/",
+"image": "https://www.ikea.com/ca/en/images/products/sjoemakt-desk-lamp-beige-ash__1441718_pe986475_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "arm"
+},
+{
 "id": "ikea-50619382",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18519,28 +18543,16 @@
 "type": "arm"
 },
 {
-"id": "ikea-40477750",
+"id": "ikea-90586959",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Nym\u00e5ne work lamp with wireless charging",
-"url": "https://www.ikea.com/ca/en/p/nymane-work-lamp-with-wireless-charging-anthracite-40477750/",
-"image": "https://www.ikea.com/ca/en/images/products/nymane-work-lamp-with-wireless-charging-anthracite__0991757_pe819571_s5.jpg",
-"price": 79.99,
-"currency": "CAD",
-"price_cad": 80,
-"type": "arm"
-},
-{
-"id": "ikea-30576251",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "\u00c5skmuller table lamp",
-"url": "https://www.ikea.com/ca/en/p/askmuller-table-lamp-dimmable-light-gray-30576251/",
-"image": "https://www.ikea.com/ca/en/images/products/askmuller-table-lamp-dimmable-light-gray__1299815_pe936785_s5.jpg",
+"name": "Sambord desk lamp",
+"url": "https://www.ikea.com/ca/en/p/sambord-desk-lamp-black-white-90586959/",
+"image": "https://www.ikea.com/ca/en/images/products/sambord-desk-lamp-black-white__1375676_pe960327_s5.jpg",
 "price": 19.99,
 "currency": "CAD",
 "price_cad": 20,
-"type": "table"
+"type": "arm"
 },
 {
 "id": "ikea-90603534",
@@ -18553,18 +18565,6 @@
 "currency": "CAD",
 "price_cad": 50,
 "type": "table"
-},
-{
-"id": "ikea-90586959",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Sambord desk lamp",
-"url": "https://www.ikea.com/ca/en/p/sambord-desk-lamp-black-white-90586959/",
-"image": "https://www.ikea.com/ca/en/images/products/sambord-desk-lamp-black-white__1375676_pe960327_s5.jpg",
-"price": 19.99,
-"currency": "CAD",
-"price_cad": 20,
-"type": "arm"
 },
 {
 "id": "ikea-80542414",
@@ -18663,18 +18663,6 @@
 "type": "floor"
 },
 {
-"id": "ikea-80563581",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "R\u00f6dflik floor/reading lamp",
-"url": "https://www.ikea.com/ca/en/p/roedflik-floor-reading-lamp-gray-green-80563581/",
-"image": "https://www.ikea.com/ca/en/images/products/roedflik-floor-reading-lamp-gray-green__1232722_pe916583_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "floor"
-},
-{
 "id": "ikea-50437773",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18684,6 +18672,18 @@
 "price": 129.0,
 "currency": "CAD",
 "price_cad": 129,
+"type": "floor"
+},
+{
+"id": "ikea-80563581",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "R\u00f6dflik floor/reading lamp",
+"url": "https://www.ikea.com/ca/en/p/roedflik-floor-reading-lamp-gray-green-80563581/",
+"image": "https://www.ikea.com/ca/en/images/products/roedflik-floor-reading-lamp-gray-green__1232722_pe916583_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
 "type": "floor"
 },
 {
@@ -18723,6 +18723,18 @@
 "type": "floor"
 },
 {
+"id": "ikea-60608509",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ikea Ps 2026 floor uplighter",
+"url": "https://www.ikea.com/ca/en/p/ikea-ps-2026-floor-uplighter-dark-red-60608509/",
+"image": "https://www.ikea.com/ca/en/images/products/ikea-ps-2026-floor-uplighter-dark-red__1418671_pe976686_s5.jpg",
+"price": 59.99,
+"currency": "CAD",
+"price_cad": 60,
+"type": "floor"
+},
+{
 "id": "ikea-00405048",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18747,15 +18759,15 @@
 "type": "floor"
 },
 {
-"id": "ikea-60608509",
+"id": "ikea-00618808",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Ikea Ps 2026 floor uplighter",
-"url": "https://www.ikea.com/ca/en/p/ikea-ps-2026-floor-uplighter-dark-red-60608509/",
-"image": "https://www.ikea.com/ca/en/images/products/ikea-ps-2026-floor-uplighter-dark-red__1418671_pe976686_s5.jpg",
-"price": 59.99,
+"name": "Akterspring floor lamp",
+"url": "https://www.ikea.com/ca/en/p/akterspring-floor-lamp-opal-white-glass-brass-plated-00618808/",
+"image": "https://www.ikea.com/ca/en/images/products/akterspring-floor-lamp-opal-white-glass-brass-plated__1531221_pe1015569_s5.jpg",
+"price": 69.99,
 "currency": "CAD",
-"price_cad": 60,
+"price_cad": 70,
 "type": "floor"
 },
 {
@@ -18771,15 +18783,15 @@
 "type": "floor"
 },
 {
-"id": "ikea-00618808",
+"id": "ikea-10309206",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Akterspring floor lamp",
-"url": "https://www.ikea.com/ca/en/p/akterspring-floor-lamp-opal-white-glass-brass-plated-00618808/",
-"image": "https://www.ikea.com/ca/en/images/products/akterspring-floor-lamp-opal-white-glass-brass-plated__1531221_pe1015569_s5.jpg",
-"price": 69.99,
+"name": "Vidja floor lamp",
+"url": "https://www.ikea.com/ca/en/p/vidja-floor-lamp-white-10309206/",
+"image": "https://www.ikea.com/ca/en/images/products/vidja-floor-lamp-white__0606512_pe682388_s5.jpg",
+"price": 59.99,
 "currency": "CAD",
-"price_cad": 70,
+"price_cad": 60,
 "type": "floor"
 },
 {
@@ -18792,18 +18804,6 @@
 "price": 139.0,
 "currency": "CAD",
 "price_cad": 139,
-"type": "floor"
-},
-{
-"id": "ikea-10309206",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Vidja floor lamp",
-"url": "https://www.ikea.com/ca/en/p/vidja-floor-lamp-white-10309206/",
-"image": "https://www.ikea.com/ca/en/images/products/vidja-floor-lamp-white__0606512_pe682388_s5.jpg",
-"price": 59.99,
-"currency": "CAD",
-"price_cad": 60,
 "type": "floor"
 },
 {
@@ -18855,18 +18855,6 @@
 "type": "floor"
 },
 {
-"id": "ikea-70216544",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Hektar floor lamp",
-"url": "https://www.ikea.com/ca/en/p/hektar-floor-lamp-dark-gray-70216544/",
-"image": "https://www.ikea.com/ca/en/images/products/hektar-floor-lamp-dark-gray__0149974_pe308131_s5.jpg",
-"price": 89.0,
-"currency": "CAD",
-"price_cad": 89,
-"type": "floor"
-},
-{
 "id": "ikea-60595677",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18876,6 +18864,18 @@
 "price": 59.99,
 "currency": "CAD",
 "price_cad": 60,
+"type": "floor"
+},
+{
+"id": "ikea-70216544",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Hektar floor lamp",
+"url": "https://www.ikea.com/ca/en/p/hektar-floor-lamp-dark-gray-70216544/",
+"image": "https://www.ikea.com/ca/en/images/products/hektar-floor-lamp-dark-gray__0149974_pe308131_s5.jpg",
+"price": 89.0,
+"currency": "CAD",
+"price_cad": 89,
 "type": "floor"
 },
 {
@@ -18903,18 +18903,6 @@
 "type": "floor"
 },
 {
-"id": "ikea-70488295",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Uppvind floor lamp",
-"url": "https://www.ikea.com/ca/en/p/uppvind-floor-lamp-brass-plated-white-70488295/",
-"image": "https://www.ikea.com/ca/en/images/products/uppvind-floor-lamp-brass-plated-white__0957412_pe804984_s5.jpg",
-"price": 129.0,
-"currency": "CAD",
-"price_cad": 129,
-"type": "floor"
-},
-{
 "id": "ikea-s59387542",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18927,15 +18915,15 @@
 "type": "floor"
 },
 {
-"id": "ikea-00331383",
+"id": "ikea-70488295",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Ranarp floor/reading lamp",
-"url": "https://www.ikea.com/ca/en/p/ranarp-floor-reading-lamp-black-00331383/",
-"image": "https://www.ikea.com/ca/en/images/products/ranarp-floor-reading-lamp-black__0606896_pe682604_s5.jpg",
-"price": 79.99,
+"name": "Uppvind floor lamp",
+"url": "https://www.ikea.com/ca/en/p/uppvind-floor-lamp-brass-plated-white-70488295/",
+"image": "https://www.ikea.com/ca/en/images/products/uppvind-floor-lamp-brass-plated-white__0957412_pe804984_s5.jpg",
+"price": 129.0,
 "currency": "CAD",
-"price_cad": 80,
+"price_cad": 129,
 "type": "floor"
 },
 {
@@ -18948,6 +18936,18 @@
 "price": 139.0,
 "currency": "CAD",
 "price_cad": 139,
+"type": "floor"
+},
+{
+"id": "ikea-00331383",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ranarp floor/reading lamp",
+"url": "https://www.ikea.com/ca/en/p/ranarp-floor-reading-lamp-black-00331383/",
+"image": "https://www.ikea.com/ca/en/images/products/ranarp-floor-reading-lamp-black__0606896_pe682604_s5.jpg",
+"price": 79.99,
+"currency": "CAD",
+"price_cad": 80,
 "type": "floor"
 },
 {
@@ -18975,18 +18975,6 @@
 "type": "floor"
 },
 {
-"id": "ikea-20573564",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Kl\u00f6ving floor lamp",
-"url": "https://www.ikea.com/ca/en/p/kloeving-floor-lamp-anthracite-20573564/",
-"image": "https://www.ikea.com/ca/en/images/products/kloeving-floor-lamp-anthracite__1341867_pe948915_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "floor"
-},
-{
 "id": "ikea-60539097",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -18996,6 +18984,18 @@
 "price": 59.99,
 "currency": "CAD",
 "price_cad": 60,
+"type": "floor"
+},
+{
+"id": "ikea-20573564",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Kl\u00f6ving floor lamp",
+"url": "https://www.ikea.com/ca/en/p/kloeving-floor-lamp-anthracite-20573564/",
+"image": "https://www.ikea.com/ca/en/images/products/kloeving-floor-lamp-anthracite__1341867_pe948915_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
 "type": "floor"
 },
 {
@@ -19059,18 +19059,6 @@
 "type": "floor"
 },
 {
-"id": "ikea-00602039",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Grejsimojs led decorative light, floor",
-"url": "https://www.ikea.com/ca/en/p/grejsimojs-led-decorative-light-floor-giraffe-yellow-battery-operated-00602039/",
-"image": "https://www.ikea.com/ca/en/images/products/grejsimojs-led-decorative-light-floor-giraffe-yellow-battery-operated__1453074_pe991272_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "floor"
-},
-{
 "id": "ikea-70566679",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19080,6 +19068,18 @@
 "price": 39.99,
 "currency": "CAD",
 "price_cad": 40,
+"type": "floor"
+},
+{
+"id": "ikea-00602039",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Grejsimojs led decorative light, floor",
+"url": "https://www.ikea.com/ca/en/p/grejsimojs-led-decorative-light-floor-giraffe-yellow-battery-operated-00602039/",
+"image": "https://www.ikea.com/ca/en/images/products/grejsimojs-led-decorative-light-floor-giraffe-yellow-battery-operated__1453074_pe991272_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
 "type": "floor"
 },
 {
@@ -19179,18 +19179,6 @@
 "type": "pendant"
 },
 {
-"id": "ikea-40441025",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Misterhult pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/misterhult-pendant-lamp-bamboo-handmade-40441025/",
-"image": "https://www.ikea.com/ca/en/images/products/misterhult-pendant-lamp-bamboo-handmade__0794605_pe765667_s5.jpg",
-"price": 89.0,
-"currency": "CAD",
-"price_cad": 89,
-"type": "pendant"
-},
-{
 "id": "ikea-20585996",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19200,6 +19188,18 @@
 "price": 79.99,
 "currency": "CAD",
 "price_cad": 80,
+"type": "pendant"
+},
+{
+"id": "ikea-40441025",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Misterhult pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/misterhult-pendant-lamp-bamboo-handmade-40441025/",
+"image": "https://www.ikea.com/ca/en/images/products/misterhult-pendant-lamp-bamboo-handmade__0794605_pe765667_s5.jpg",
+"price": 89.0,
+"currency": "CAD",
+"price_cad": 89,
 "type": "pendant"
 },
 {
@@ -19251,18 +19251,6 @@
 "type": "pendant"
 },
 {
-"id": "ikea-s29618167",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Kappeland / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/kappeland-havsdjup-pendant-lamp-black-rattan-s29618167/",
-"image": "https://www.ikea.com/ca/en/images/products/kappeland-havsdjup-pendant-lamp-black-rattan__1200471_pe904980_s5.jpg",
-"price": 69.99,
-"currency": "CAD",
-"price_cad": 70,
-"type": "pendant"
-},
-{
 "id": "ikea-10580070",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19275,15 +19263,27 @@
 "type": "pendant"
 },
 {
-"id": "ikea-00469120",
+"id": "ikea-s29618167",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Vindkast pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/vindkast-pendant-lamp-white-00469120/",
-"image": "https://www.ikea.com/ca/en/images/products/vindkast-pendant-lamp-white__0805857_pe769703_s5.jpg",
-"price": 49.99,
+"name": "Kappeland / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/kappeland-havsdjup-pendant-lamp-black-rattan-s29618167/",
+"image": "https://www.ikea.com/ca/en/images/products/kappeland-havsdjup-pendant-lamp-black-rattan__1200471_pe904980_s5.jpg",
+"price": 69.99,
 "currency": "CAD",
-"price_cad": 50,
+"price_cad": 70,
+"type": "pendant"
+},
+{
+"id": "ikea-80577700",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Mudderverk pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/mudderverk-pendant-lamp-brass-opal-white-glass-80577700/",
+"image": "https://www.ikea.com/ca/en/images/products/mudderverk-pendant-lamp-brass-opal-white-glass__1353360_pe952221_s5.jpg",
+"price": 59.99,
+"currency": "CAD",
+"price_cad": 60,
 "type": "pendant"
 },
 {
@@ -19311,18 +19311,6 @@
 "type": "pendant"
 },
 {
-"id": "ikea-80577700",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Mudderverk pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/mudderverk-pendant-lamp-brass-opal-white-glass-80577700/",
-"image": "https://www.ikea.com/ca/en/images/products/mudderverk-pendant-lamp-brass-opal-white-glass__1353360_pe952221_s5.jpg",
-"price": 59.99,
-"currency": "CAD",
-"price_cad": 60,
-"type": "pendant"
-},
-{
 "id": "ikea-10595868",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19347,12 +19335,36 @@
 "type": "pendant"
 },
 {
+"id": "ikea-00469120",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Vindkast pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/vindkast-pendant-lamp-white-00469120/",
+"image": "https://www.ikea.com/ca/en/images/products/vindkast-pendant-lamp-white__0805857_pe769703_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "pendant"
+},
+{
 "id": "ikea-00566734",
 "store": "IKEA Canada",
 "brand": "IKEA",
 "name": "Taggtofs pendant lamp shade",
 "url": "https://www.ikea.com/ca/en/p/taggtofs-pendant-lamp-shade-white-bamboo-00566734/",
 "image": "https://www.ikea.com/ca/en/images/products/taggtofs-pendant-lamp-shade-white-bamboo__1405017_pe970318_s5.jpg",
+"price": 39.99,
+"currency": "CAD",
+"price_cad": 40,
+"type": "pendant"
+},
+{
+"id": "ikea-50333049",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Jakobsbyn pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/jakobsbyn-pendant-lamp-shade-smoked-50333049/",
+"image": "https://www.ikea.com/ca/en/images/products/jakobsbyn-pendant-lamp-shade-smoked__0491396_pe625036_s5.jpg",
 "price": 39.99,
 "currency": "CAD",
 "price_cad": 40,
@@ -19377,18 +19389,6 @@
 "name": "Torared pendant lamp shade",
 "url": "https://www.ikea.com/ca/en/p/torared-pendant-lamp-shade-sedge-handmade-20430382/",
 "image": "https://www.ikea.com/ca/en/images/products/torared-pendant-lamp-shade-sedge-handmade__0764657_pe753261_s5.jpg",
-"price": 39.99,
-"currency": "CAD",
-"price_cad": 40,
-"type": "pendant"
-},
-{
-"id": "ikea-50333049",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Jakobsbyn pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/jakobsbyn-pendant-lamp-shade-smoked-50333049/",
-"image": "https://www.ikea.com/ca/en/images/products/jakobsbyn-pendant-lamp-shade-smoked__0491396_pe625036_s5.jpg",
 "price": 39.99,
 "currency": "CAD",
 "price_cad": 40,
@@ -19443,6 +19443,18 @@
 "type": "pendant"
 },
 {
+"id": "ikea-20531748",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ikea Ps 2014 pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/ikea-ps-2014-pendant-lamp-black-20531748/",
+"image": "https://www.ikea.com/ca/en/images/products/ikea-ps-2014-pendant-lamp-black__1120764_pe873940_s5.jpg",
+"price": 79.99,
+"currency": "CAD",
+"price_cad": 80,
+"type": "pendant"
+},
+{
 "id": "ikea-s09490122",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19455,15 +19467,15 @@
 "type": "pendant"
 },
 {
-"id": "ikea-20531748",
+"id": "ikea-90596784",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Ikea Ps 2014 pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/ikea-ps-2014-pendant-lamp-black-20531748/",
-"image": "https://www.ikea.com/ca/en/images/products/ikea-ps-2014-pendant-lamp-black__1120764_pe873940_s5.jpg",
-"price": 79.99,
+"name": "Skivtofs pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/skivtofs-pendant-lamp-off-white-ceramic-90596784/",
+"image": "https://www.ikea.com/ca/en/images/products/skivtofs-pendant-lamp-off-white-ceramic__1456460_pe992337_s5.jpg",
+"price": 29.99,
 "currency": "CAD",
-"price_cad": 80,
+"price_cad": 30,
 "type": "pendant"
 },
 {
@@ -19491,18 +19503,6 @@
 "type": "pendant"
 },
 {
-"id": "ikea-20430377",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Regnskur pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/regnskur-pendant-lamp-shade-round-white-20430377/",
-"image": "https://www.ikea.com/ca/en/images/products/regnskur-pendant-lamp-shade-round-white__0813129_pe772291_s5.jpg",
-"price": 39.99,
-"currency": "CAD",
-"price_cad": 40,
-"type": "pendant"
-},
-{
 "id": "ikea-60478107",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19515,99 +19515,15 @@
 "type": "pendant"
 },
 {
-"id": "ikea-90596784",
+"id": "ikea-20430377",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Skivtofs pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/skivtofs-pendant-lamp-off-white-ceramic-90596784/",
-"image": "https://www.ikea.com/ca/en/images/products/skivtofs-pendant-lamp-off-white-ceramic__1456460_pe992337_s5.jpg",
-"price": 29.99,
-"currency": "CAD",
-"price_cad": 30,
-"type": "pendant"
-},
-{
-"id": "ikea-80216534",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Hektar pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/hektar-pendant-lamp-dark-gray-80216534/",
-"image": "https://www.ikea.com/ca/en/images/products/hektar-pendant-lamp-dark-gray__0607416_pe682966_s5.jpg",
-"price": 79.99,
-"currency": "CAD",
-"price_cad": 80,
-"type": "pendant"
-},
-{
-"id": "ikea-s79618198",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Dykarklocka / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/dykarklocka-havsdjup-pendant-lamp-white-stained-oak-veneer-white-s79618198/",
-"image": "https://www.ikea.com/ca/en/images/products/dykarklocka-havsdjup-pendant-lamp-white-stained-oak-veneer-white__1359773_pe954249_s5.jpg",
-"price": 89.99,
-"currency": "CAD",
-"price_cad": 90,
-"type": "pendant"
-},
-{
-"id": "ikea-10390956",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ranarp pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/ranarp-pendant-lamp-black-10390956/",
-"image": "https://www.ikea.com/ca/en/images/products/ranarp-pendant-lamp-black__0613059_pe686147_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "pendant"
-},
-{
-"id": "ikea-70566429",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Remt\u00e5ng pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/remtang-pendant-lamp-gray-green-70566429/",
-"image": "https://www.ikea.com/ca/en/images/products/remtang-pendant-lamp-gray-green__1256514_pe925091_s5.jpg",
-"price": 24.99,
-"currency": "CAD",
-"price_cad": 25,
-"type": "pendant"
-},
-{
-"id": "ikea-s39618119",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "B\u00e4cknate / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/baecknate-havsdjup-pendant-lamp-white-s39618119/",
-"image": "https://www.ikea.com/ca/en/images/products/baecknate-havsdjup-pendant-lamp-white__1367253_pe957290_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "pendant"
-},
-{
-"id": "ikea-s29626902",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Kv\u00e4llsdopp / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/kvaellsdopp-havsdjup-pendant-lamp-black-s29626902/",
-"image": "https://www.ikea.com/ca/en/images/products/kvaellsdopp-havsdjup-pendant-lamp-black__1544234_pe1019105_s5.jpg",
+"name": "Regnskur pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/regnskur-pendant-lamp-shade-round-white-20430377/",
+"image": "https://www.ikea.com/ca/en/images/products/regnskur-pendant-lamp-shade-round-white__0813129_pe772291_s5.jpg",
 "price": 39.99,
 "currency": "CAD",
 "price_cad": 40,
-"type": "pendant"
-},
-{
-"id": "ikea-50499266",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "H\u00f6gvind pendant lamp with 3 lamps",
-"url": "https://www.ikea.com/ca/en/p/hoegvind-pendant-lamp-with-3-lamps-nickel-plated-gray-glass-50499266/",
-"image": "https://www.ikea.com/ca/en/images/products/hoegvind-pendant-lamp-with-3-lamps-nickel-plated-gray-glass__1045903_pe842765_s5.jpg",
-"price": 149.0,
-"currency": "CAD",
-"price_cad": 149,
 "type": "pendant"
 },
 {
@@ -19623,24 +19539,84 @@
 "type": "pendant"
 },
 {
-"id": "ikea-80580731",
+"id": "ikea-80216534",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Bl\u00e5st\u00e5ng pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/blastang-pendant-lamp-shade-80580731/",
-"image": "https://www.ikea.com/ca/en/images/products/blastang-pendant-lamp-shade__1269183_pe929029_s5.jpg",
-"price": 29.99,
+"name": "Hektar pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/hektar-pendant-lamp-dark-gray-80216534/",
+"image": "https://www.ikea.com/ca/en/images/products/hektar-pendant-lamp-dark-gray__0607416_pe682966_s5.jpg",
+"price": 79.99,
 "currency": "CAD",
-"price_cad": 30,
+"price_cad": 80,
 "type": "pendant"
 },
 {
-"id": "ikea-10595689",
+"id": "ikea-50499266",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Sj\u00f6makt pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/sjoemakt-pendant-lamp-beige-ash-10595689/",
-"image": "https://www.ikea.com/ca/en/images/products/sjoemakt-pendant-lamp-beige-ash__1456393_pe992326_s5.jpg",
+"name": "H\u00f6gvind pendant lamp with 3 lamps",
+"url": "https://www.ikea.com/ca/en/p/hoegvind-pendant-lamp-with-3-lamps-nickel-plated-gray-glass-50499266/",
+"image": "https://www.ikea.com/ca/en/images/products/hoegvind-pendant-lamp-with-3-lamps-nickel-plated-gray-glass__1045903_pe842765_s5.jpg",
+"price": 149.0,
+"currency": "CAD",
+"price_cad": 149,
+"type": "pendant"
+},
+{
+"id": "ikea-70566429",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Remt\u00e5ng pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/remtang-pendant-lamp-gray-green-70566429/",
+"image": "https://www.ikea.com/ca/en/images/products/remtang-pendant-lamp-gray-green__1256514_pe925091_s5.jpg",
+"price": 24.99,
+"currency": "CAD",
+"price_cad": 25,
+"type": "pendant"
+},
+{
+"id": "ikea-10390956",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ranarp pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/ranarp-pendant-lamp-black-10390956/",
+"image": "https://www.ikea.com/ca/en/images/products/ranarp-pendant-lamp-black__0613059_pe686147_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "pendant"
+},
+{
+"id": "ikea-s39618119",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "B\u00e4cknate / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/baecknate-havsdjup-pendant-lamp-white-s39618119/",
+"image": "https://www.ikea.com/ca/en/images/products/baecknate-havsdjup-pendant-lamp-white__1367253_pe957290_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "pendant"
+},
+{
+"id": "ikea-s79618198",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Dykarklocka / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/dykarklocka-havsdjup-pendant-lamp-white-stained-oak-veneer-white-s79618198/",
+"image": "https://www.ikea.com/ca/en/images/products/dykarklocka-havsdjup-pendant-lamp-white-stained-oak-veneer-white__1359773_pe954249_s5.jpg",
+"price": 89.99,
+"currency": "CAD",
+"price_cad": 90,
+"type": "pendant"
+},
+{
+"id": "ikea-s29626902",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Kv\u00e4llsdopp / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/kvaellsdopp-havsdjup-pendant-lamp-black-s29626902/",
+"image": "https://www.ikea.com/ca/en/images/products/kvaellsdopp-havsdjup-pendant-lamp-black__1544234_pe1019105_s5.jpg",
 "price": 39.99,
 "currency": "CAD",
 "price_cad": 40,
@@ -19659,15 +19635,27 @@
 "type": "pendant"
 },
 {
-"id": "ikea-00591644",
+"id": "ikea-s09618130",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Akterspring pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/akterspring-pendant-lamp-opal-white-glass-brass-plated-00591644/",
-"image": "https://www.ikea.com/ca/en/images/products/akterspring-pendant-lamp-opal-white-glass-brass-plated__1416206_pe975488_s5.jpg",
-"price": 99.0,
+"name": "Brunsta / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/brunsta-havsdjup-pendant-lamp-black-s09618130/",
+"image": "https://www.ikea.com/ca/en/images/products/brunsta-havsdjup-pendant-lamp-black__0669224_pe714900_s5.jpg",
+"price": 19.99,
 "currency": "CAD",
-"price_cad": 99,
+"price_cad": 20,
+"type": "pendant"
+},
+{
+"id": "ikea-10595689",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Sj\u00f6makt pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/sjoemakt-pendant-lamp-beige-ash-10595689/",
+"image": "https://www.ikea.com/ca/en/images/products/sjoemakt-pendant-lamp-beige-ash__1456393_pe992326_s5.jpg",
+"price": 39.99,
+"currency": "CAD",
+"price_cad": 40,
 "type": "pendant"
 },
 {
@@ -19683,147 +19671,39 @@
 "type": "table"
 },
 {
-"id": "ikea-s49618208",
+"id": "ikea-80580731",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Risbyn / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/risbyn-havsdjup-pendant-lamp-onion-shape-white-s49618208/",
-"image": "https://www.ikea.com/ca/en/images/products/risbyn-havsdjup-pendant-lamp-onion-shape-white__1454546_pe991689_s5.jpg",
-"price": 39.99,
+"name": "Bl\u00e5st\u00e5ng pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/blastang-pendant-lamp-shade-80580731/",
+"image": "https://www.ikea.com/ca/en/images/products/blastang-pendant-lamp-shade__1269183_pe929029_s5.jpg",
+"price": 29.99,
 "currency": "CAD",
-"price_cad": 40,
+"price_cad": 30,
 "type": "pendant"
 },
 {
-"id": "ikea-s79618141",
+"id": "ikea-00591644",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Brunsta / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/brunsta-havsdjup-pendant-lamp-black-s79618141/",
-"image": "https://www.ikea.com/ca/en/images/products/brunsta-havsdjup-pendant-lamp-black__0669228_pe714904_s5.jpg",
-"price": 24.99,
+"name": "Akterspring pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/akterspring-pendant-lamp-opal-white-glass-brass-plated-00591644/",
+"image": "https://www.ikea.com/ca/en/images/products/akterspring-pendant-lamp-opal-white-glass-brass-plated__1416206_pe975488_s5.jpg",
+"price": 99.0,
 "currency": "CAD",
-"price_cad": 25,
+"price_cad": 99,
 "type": "pendant"
 },
 {
-"id": "ikea-10595849",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Kransalg pendant lamp with 5 lights",
-"url": "https://www.ikea.com/ca/en/p/kransalg-pendant-lamp-with-5-lights-black-10595849/",
-"image": "https://www.ikea.com/ca/en/images/products/kransalg-pendant-lamp-with-5-lights-black__1456467_pe992340_s5.jpg",
-"price": 79.99,
-"currency": "CAD",
-"price_cad": 80,
-"type": "pendant"
-},
-{
-"id": "ikea-10528360",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Skymningen pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/skymningen-pendant-lamp-white-10528360/",
-"image": "https://www.ikea.com/ca/en/images/products/skymningen-pendant-lamp-white__0646186_pe704010_s5.jpg",
-"price": 119.0,
-"currency": "CAD",
-"price_cad": 119,
-"type": "pendant"
-},
-{
-"id": "ikea-70603865",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Grejsimojs pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/grejsimojs-pendant-lamp-shade-white-yellow-70603865/",
-"image": "https://www.ikea.com/ca/en/images/products/grejsimojs-pendant-lamp-shade-white-yellow__1450301_pe990283_s5.jpg",
-"price": 4.99,
-"currency": "CAD",
-"price_cad": 5,
-"type": "pendant"
-},
-{
-"id": "ikea-80625367",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Varmblixt led pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/varmblixt-led-pendant-lamp-dimmable-smart-white-glass-white-spectrum-80625367/",
-"image": "https://www.ikea.com/ca/en/images/products/varmblixt-led-pendant-lamp-dimmable-smart-white-glass-white-spectrum__1507499_pe1009356_s5.jpg",
-"price": 239.0,
-"currency": "CAD",
-"price_cad": 239,
-"type": "pendant"
-},
-{
-"id": "ikea-80598123",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Sandkorn pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/sandkorn-pendant-lamp-shade-handmade-rattan-80598123/",
-"image": "https://www.ikea.com/ca/en/images/products/sandkorn-pendant-lamp-shade-handmade-rattan__1450306_pe990284_s5.jpg",
-"price": 59.99,
-"currency": "CAD",
-"price_cad": 60,
-"type": "pendant"
-},
-{
-"id": "ikea-00504048",
+"id": "ikea-80503832",
 "store": "IKEA Canada",
 "brand": "IKEA",
 "name": "Nym\u00e5ne led pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/nymane-led-pendant-lamp-wireless-dimmable-white-spectrum-anthracite-00504048/",
-"image": "https://www.ikea.com/ca/en/images/products/nymane-led-pendant-lamp-wireless-dimmable-white-spectrum-anthracite__1008036_pe826684_s5.jpg",
+"url": "https://www.ikea.com/ca/en/p/nymane-led-pendant-lamp-wireless-dimmable-white-spectrum-white-80503832/",
+"image": "https://www.ikea.com/ca/en/images/products/nymane-led-pendant-lamp-wireless-dimmable-white-spectrum-white__1008045_pe826687_s5.jpg",
 "price": 119.0,
 "currency": "CAD",
 "price_cad": 119,
-"type": "pendant"
-},
-{
-"id": "ikea-80540189",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Kappeland pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/kappeland-pendant-lamp-shade-rattan-80540189/",
-"image": "https://www.ikea.com/ca/en/images/products/kappeland-pendant-lamp-shade-rattan__1162534_pe889851_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "pendant"
-},
-{
-"id": "ikea-s69567811",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Sunneby / Molnskikt pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/sunneby-molnskikt-pendant-lamp-black-dark-red-velvet-s69567811/",
-"image": "https://www.ikea.com/ca/en/images/products/sunneby-molnskikt-pendant-lamp-black-dark-red-velvet__1311619_pe940030_s5.jpg",
-"price": 36.99,
-"currency": "CAD",
-"price_cad": 37,
-"type": "pendant"
-},
-{
-"id": "ikea-10499621",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "J\u00e4rpliden pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/jaerpliden-pendant-lamp-white-glass-nickel-plated-10499621/",
-"image": "https://www.ikea.com/ca/en/images/products/jaerpliden-pendant-lamp-white-glass-nickel-plated__0998174_pe822956_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
-"type": "pendant"
-},
-{
-"id": "ikea-s89618230",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Torared / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/torared-havsdjup-pendant-lamp-handmade-sedge-black-s89618230/",
-"image": "https://www.ikea.com/ca/en/images/products/torared-havsdjup-pendant-lamp-handmade-sedge-black__1454549_pe991690_s5.jpg",
-"price": 49.99,
-"currency": "CAD",
-"price_cad": 50,
 "type": "pendant"
 },
 {
@@ -19839,12 +19719,156 @@
 "type": "pendant"
 },
 {
+"id": "ikea-s49618208",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Risbyn / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/risbyn-havsdjup-pendant-lamp-onion-shape-white-s49618208/",
+"image": "https://www.ikea.com/ca/en/images/products/risbyn-havsdjup-pendant-lamp-onion-shape-white__1454546_pe991689_s5.jpg",
+"price": 39.99,
+"currency": "CAD",
+"price_cad": 40,
+"type": "pendant"
+},
+{
+"id": "ikea-80625367",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Varmblixt led pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/varmblixt-led-pendant-lamp-dimmable-smart-white-glass-white-spectrum-80625367/",
+"image": "https://www.ikea.com/ca/en/images/products/varmblixt-led-pendant-lamp-dimmable-smart-white-glass-white-spectrum__1507499_pe1009356_s5.jpg",
+"price": 239.0,
+"currency": "CAD",
+"price_cad": 239,
+"type": "pendant"
+},
+{
+"id": "ikea-s69567811",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Sunneby / Molnskikt pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/sunneby-molnskikt-pendant-lamp-black-dark-red-velvet-s69567811/",
+"image": "https://www.ikea.com/ca/en/images/products/sunneby-molnskikt-pendant-lamp-black-dark-red-velvet__1311619_pe940030_s5.jpg",
+"price": 36.99,
+"currency": "CAD",
+"price_cad": 37,
+"type": "pendant"
+},
+{
+"id": "ikea-80598123",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Sandkorn pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/sandkorn-pendant-lamp-shade-handmade-rattan-80598123/",
+"image": "https://www.ikea.com/ca/en/images/products/sandkorn-pendant-lamp-shade-handmade-rattan__1450306_pe990284_s5.jpg",
+"price": 59.99,
+"currency": "CAD",
+"price_cad": 60,
+"type": "pendant"
+},
+{
+"id": "ikea-10595849",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Kransalg pendant lamp with 5 lights",
+"url": "https://www.ikea.com/ca/en/p/kransalg-pendant-lamp-with-5-lights-black-10595849/",
+"image": "https://www.ikea.com/ca/en/images/products/kransalg-pendant-lamp-with-5-lights-black__1456467_pe992340_s5.jpg",
+"price": 79.99,
+"currency": "CAD",
+"price_cad": 80,
+"type": "pendant"
+},
+{
+"id": "ikea-80540189",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Kappeland pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/kappeland-pendant-lamp-shade-rattan-80540189/",
+"image": "https://www.ikea.com/ca/en/images/products/kappeland-pendant-lamp-shade-rattan__1162534_pe889851_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "pendant"
+},
+{
+"id": "ikea-70603865",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Grejsimojs pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/grejsimojs-pendant-lamp-shade-white-yellow-70603865/",
+"image": "https://www.ikea.com/ca/en/images/products/grejsimojs-pendant-lamp-shade-white-yellow__1450301_pe990283_s5.jpg",
+"price": 4.99,
+"currency": "CAD",
+"price_cad": 5,
+"type": "pendant"
+},
+{
+"id": "ikea-10528360",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Skymningen pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/skymningen-pendant-lamp-white-10528360/",
+"image": "https://www.ikea.com/ca/en/images/products/skymningen-pendant-lamp-white__0646186_pe704010_s5.jpg",
+"price": 119.0,
+"currency": "CAD",
+"price_cad": 119,
+"type": "pendant"
+},
+{
+"id": "ikea-s79392608",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Regnskur / Sunneby pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/regnskur-sunneby-pendant-lamp-white-s79392608/",
+"image": "https://www.ikea.com/ca/en/images/products/regnskur-sunneby-pendant-lamp-white__0928627_pe789930_s5.jpg",
+"price": 56.99,
+"currency": "CAD",
+"price_cad": 57,
+"type": "pendant"
+},
+{
+"id": "ikea-10499621",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "J\u00e4rpliden pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/jaerpliden-pendant-lamp-white-glass-nickel-plated-10499621/",
+"image": "https://www.ikea.com/ca/en/images/products/jaerpliden-pendant-lamp-white-glass-nickel-plated__0998174_pe822956_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "pendant"
+},
+{
+"id": "ikea-s49618802",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Taggtofs / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/taggtofs-havsdjup-pendant-lamp-white-bamboo-s49618802/",
+"image": "https://www.ikea.com/ca/en/images/products/taggtofs-havsdjup-pendant-lamp-white-bamboo__1454265_pe991588_s5.jpg",
+"price": 49.99,
+"currency": "CAD",
+"price_cad": 50,
+"type": "pendant"
+},
+{
 "id": "ikea-80586969",
 "store": "IKEA Canada",
 "brand": "IKEA",
 "name": "Sambord pendant lamp with 3 lamps",
 "url": "https://www.ikea.com/ca/en/p/sambord-pendant-lamp-with-3-lamps-black-white-80586969/",
 "image": "https://www.ikea.com/ca/en/images/products/sambord-pendant-lamp-with-3-lamps-black-white__1369070_pe958015_s5.jpg",
+"price": 39.99,
+"currency": "CAD",
+"price_cad": 40,
+"type": "pendant"
+},
+{
+"id": "ikea-80574240",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ytl\u00e4ge pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/ytlaege-pendant-lamp-white-80574240/",
+"image": "https://www.ikea.com/ca/en/images/products/ytlaege-pendant-lamp-white__1248107_pe923610_s5.jpg",
 "price": 39.99,
 "currency": "CAD",
 "price_cad": 40,
@@ -19863,30 +19887,6 @@
 "type": "pendant"
 },
 {
-"id": "ikea-80574240",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ytl\u00e4ge pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/ytlaege-pendant-lamp-white-80574240/",
-"image": "https://www.ikea.com/ca/en/images/products/ytlaege-pendant-lamp-white__1248107_pe923610_s5.jpg",
-"price": 39.99,
-"currency": "CAD",
-"price_cad": 40,
-"type": "pendant"
-},
-{
-"id": "ikea-s69617873",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ringsta / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/ringsta-havsdjup-pendant-lamp-black-white-s69617873/",
-"image": "https://www.ikea.com/ca/en/images/products/ringsta-havsdjup-pendant-lamp-black-white__1448852_pe989670_s5.jpg",
-"price": 29.99,
-"currency": "CAD",
-"price_cad": 30,
-"type": "pendant"
-},
-{
 "id": "ikea-30597220",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19899,51 +19899,15 @@
 "type": "pendant"
 },
 {
-"id": "ikea-s79392608",
+"id": "ikea-s89618230",
 "store": "IKEA Canada",
 "brand": "IKEA",
-"name": "Regnskur / Sunneby pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/regnskur-sunneby-pendant-lamp-white-s79392608/",
-"image": "https://www.ikea.com/ca/en/images/products/regnskur-sunneby-pendant-lamp-white__0928627_pe789930_s5.jpg",
-"price": 56.99,
-"currency": "CAD",
-"price_cad": 57,
-"type": "pendant"
-},
-{
-"id": "ikea-s49618802",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Taggtofs / Havsdjup pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/taggtofs-havsdjup-pendant-lamp-white-bamboo-s49618802/",
-"image": "https://www.ikea.com/ca/en/images/products/taggtofs-havsdjup-pendant-lamp-white-bamboo__1454265_pe991588_s5.jpg",
+"name": "Torared / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/torared-havsdjup-pendant-lamp-handmade-sedge-black-s89618230/",
+"image": "https://www.ikea.com/ca/en/images/products/torared-havsdjup-pendant-lamp-handmade-sedge-black__1454549_pe991690_s5.jpg",
 "price": 49.99,
 "currency": "CAD",
 "price_cad": 50,
-"type": "pendant"
-},
-{
-"id": "ikea-10579774",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Brunsta pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/brunsta-pendant-lamp-shade-black-10579774/",
-"image": "https://www.ikea.com/ca/en/images/products/brunsta-pendant-lamp-shade-black__1375916_pe960377_s5.jpg",
-"price": 14.99,
-"currency": "CAD",
-"price_cad": 15,
-"type": "pendant"
-},
-{
-"id": "ikea-30492483",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Kallfront pendant lamp shade",
-"url": "https://www.ikea.com/ca/en/p/kallfront-pendant-lamp-shade-black-30492483/",
-"image": "https://www.ikea.com/ca/en/images/products/kallfront-pendant-lamp-shade-black__1045482_pe842633_s5.jpg",
-"price": 24.99,
-"currency": "CAD",
-"price_cad": 25,
 "type": "pendant"
 },
 {
@@ -19959,6 +19923,42 @@
 "type": "pendant"
 },
 {
+"id": "ikea-30492483",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Kallfront pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/kallfront-pendant-lamp-shade-black-30492483/",
+"image": "https://www.ikea.com/ca/en/images/products/kallfront-pendant-lamp-shade-black__1045482_pe842633_s5.jpg",
+"price": 24.99,
+"currency": "CAD",
+"price_cad": 25,
+"type": "pendant"
+},
+{
+"id": "ikea-s69617873",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ringsta / Havsdjup pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/ringsta-havsdjup-pendant-lamp-black-white-s69617873/",
+"image": "https://www.ikea.com/ca/en/images/products/ringsta-havsdjup-pendant-lamp-black-white__1448852_pe989670_s5.jpg",
+"price": 29.99,
+"currency": "CAD",
+"price_cad": 30,
+"type": "pendant"
+},
+{
+"id": "ikea-10579774",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Brunsta pendant lamp shade",
+"url": "https://www.ikea.com/ca/en/p/brunsta-pendant-lamp-shade-black-10579774/",
+"image": "https://www.ikea.com/ca/en/images/products/brunsta-pendant-lamp-shade-black__1375916_pe960377_s5.jpg",
+"price": 14.99,
+"currency": "CAD",
+"price_cad": 15,
+"type": "pendant"
+},
+{
 "id": "ikea-s49620409",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -19971,30 +19971,6 @@
 "type": "pendant"
 },
 {
-"id": "ikea-00377210",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Nym\u00f6 lamp shade",
-"url": "https://www.ikea.com/ca/en/p/nymoe-lamp-shade-black-brass-color-00377210/",
-"image": "https://www.ikea.com/ca/en/images/products/nymoe-lamp-shade-black-brass-color__0503233_pe632555_s5.jpg",
-"price": 44.99,
-"currency": "CAD",
-"price_cad": 45,
-"type": "table"
-},
-{
-"id": "ikea-30575204",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Molnskikt lamp shade",
-"url": "https://www.ikea.com/ca/en/p/molnskikt-lamp-shade-dark-red-velvet-30575204/",
-"image": "https://www.ikea.com/ca/en/images/products/molnskikt-lamp-shade-dark-red-velvet__1270226_pe929249_s5.jpg",
-"price": 19.99,
-"currency": "CAD",
-"price_cad": 20,
-"type": "table"
-},
-{
 "id": "ikea-60555997",
 "store": "IKEA Canada",
 "brand": "IKEA",
@@ -20005,54 +19981,6 @@
 "currency": "CAD",
 "price_cad": 30,
 "type": "pendant"
-},
-{
-"id": "ikea-40558925",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ackja pendant lamp",
-"url": "https://www.ikea.com/ca/en/p/ackja-pendant-lamp-wave-shaped-black-40558925/",
-"image": "https://www.ikea.com/ca/en/images/products/ackja-pendant-lamp-wave-shaped-black__1216203_pe912355_s5.jpg",
-"price": 29.99,
-"currency": "CAD",
-"price_cad": 30,
-"type": "pendant"
-},
-{
-"id": "ikea-10607135",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Ringsta lamp shade",
-"url": "https://www.ikea.com/ca/en/p/ringsta-lamp-shade-black-white-10607135/",
-"image": "https://www.ikea.com/ca/en/images/products/ringsta-lamp-shade-black-white__1377561_pe960914_s5.jpg",
-"price": 19.99,
-"currency": "CAD",
-"price_cad": 20,
-"type": "table"
-},
-{
-"id": "ikea-30405457",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Myrhult lamp shade",
-"url": "https://www.ikea.com/ca/en/p/myrhult-lamp-shade-white-30405457/",
-"image": "https://www.ikea.com/ca/en/images/products/myrhult-lamp-shade-white__0759292_pe750284_s5.jpg",
-"price": 17.99,
-"currency": "CAD",
-"price_cad": 18,
-"type": "table"
-},
-{
-"id": "ikea-20509549",
-"store": "IKEA Canada",
-"brand": "IKEA",
-"name": "Skottorp lamp shade",
-"url": "https://www.ikea.com/ca/en/p/skottorp-lamp-shade-light-gray-20509549/",
-"image": "https://www.ikea.com/ca/en/images/products/skottorp-lamp-shade-light-gray__0984223_pe816168_s5.jpg",
-"price": 9.99,
-"currency": "CAD",
-"price_cad": 10,
-"type": "table"
 },
 {
 "id": "ikea-60578791",
@@ -20076,6 +20004,18 @@
 "price": 14.99,
 "currency": "CAD",
 "price_cad": 15,
+"type": "pendant"
+},
+{
+"id": "ikea-40558925",
+"store": "IKEA Canada",
+"brand": "IKEA",
+"name": "Ackja pendant lamp",
+"url": "https://www.ikea.com/ca/en/p/ackja-pendant-lamp-wave-shaped-black-40558925/",
+"image": "https://www.ikea.com/ca/en/images/products/ackja-pendant-lamp-wave-shaped-black__1216203_pe912355_s5.jpg",
+"price": 29.99,
+"currency": "CAD",
+"price_cad": 30,
 "type": "pendant"
 },
 {
