@@ -44,7 +44,29 @@ figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; max-width: 460
   margin: 48px 0 72px;
 }
 
-/* Photos sit on a 12 column grid. Each figure picks its own columns in the
+/* One robot per row. "flip" puts the photo on the right, "tall" is for
+   portrait photos. */
+.project-row {
+  display: grid;
+  grid-template-columns: 2.6fr 1fr;
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+.project-row.flip { grid-template-columns: 1fr 2.6fr; }
+.project-row.flip .photo { order: 1; }
+.project-row.tall { grid-template-columns: 2fr 2.6fr; }
+.project-row.tall.flip { grid-template-columns: 2.6fr 2fr; }
+.project-row img { aspect-ratio: 3 / 2; max-height: 85vh; object-fit: cover; }
+.project-row.tall img { aspect-ratio: 3 / 4; object-position: 50% 75%; }
+.project-row > div { max-width: 340px; padding-right: 24px; }
+.project-row.flip > div { padding: 0 0 0 24px; }
+.project-row.tall.flip > div { justify-self: end; }
+.project-row h2 { font-size: 28px; }
+.project-row p { margin: 0 0 10px; }
+.project-row .year { margin-top: 6px; color: #555; }
+
+/* Project pages. Photos sit on a 12 column grid. Each figure picks its own columns in the
    HTML with --at, so the sizes are deliberate and easy to change. */
 .photos {
   display: grid;
@@ -70,6 +92,11 @@ footer { border-top: 1px solid #1a1a1a; margin: 96px 24px 0; padding: 18px 0 40p
 .project .meta { font-size: 15px; color: #555; margin: 10px 0 0; }
 
 @media (max-width: 760px) {
+  .project-row, .project-row.flip, .project-row.tall, .project-row.tall.flip { grid-template-columns: 1fr; gap: 14px; margin-bottom: 44px; }
+  .project-row.flip .photo { order: 0; }
+  .project-row > div, .project-row.flip > div, .project-row.tall.flip > div { justify-self: start; padding: 0 16px; max-width: 460px; }
+  .project-row h2 { font-size: 24px; }
+  .project-row.tall img { max-height: none; }
   body { font-size: 16px; }
   h1 { font-size: 31px; }
   .lead img { height: 58vw; min-height: 240px; }
