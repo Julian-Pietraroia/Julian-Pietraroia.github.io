@@ -23,6 +23,9 @@ figure { margin: 0; }
 img, video { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; max-width: 460px; }
 
+.company { display: inline-block; margin-top: 18px; border: 0; text-decoration: none; }
+.company img { display: block; width: 112px; height: auto; }
+
 .links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; padding: 0; list-style: none; }
 
 .skip { position: absolute; left: -9999px; }
