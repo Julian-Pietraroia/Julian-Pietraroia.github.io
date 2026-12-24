@@ -56,7 +56,10 @@ figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; max-width: 460
 .photos figure { grid-column: var(--at); }
 
 .coverage { margin: 0; padding: 0; list-style: none; }
-.coverage li + li { margin-top: 18px; }
+.coverage li { display: flex; gap: 18px; align-items: flex-start; }
+.coverage li + li { margin-top: 20px; }
+.coverage img { display: block; width: 132px; height: 88px; object-fit: cover; }
+.coverage p { margin: 0; }
 
 footer { border-top: 1px solid #1a1a1a; margin: 96px 24px 0; padding: 18px 0 40px; }
 
