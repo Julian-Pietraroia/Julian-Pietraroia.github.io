@@ -3,11 +3,6 @@
 Photos and videos used by the project pages. `*-still.jpg` files are video posters.
 
 `vex-worlds-trophies.jpg` is a photo by @Iain05 and is not used on the site.
-The RC car drawings are only the ones whose title block reads JULIAN PIETRAROIA.
-The source reports also contain teammates' drawings.
-
-**Do not publish the source PDFs.** Their title pages carry six students' full
-names and student numbers.
 
 ## Converting
 
