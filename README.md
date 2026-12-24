@@ -14,7 +14,7 @@ request is the Libre Caslon Text webfont.
 index.html          home page
 style.css           styles for the home page and project pages
 high-stakes/  net-robot/  cup-pong-turret/
-combat-robots/  line-follower/  rc-car/
+combat-robots/  line-follower/
                     one index.html per project
 assets/projects/    photos, videos and video stills
 stomp-pad/  lamp-tinder/  linkage-sim/
