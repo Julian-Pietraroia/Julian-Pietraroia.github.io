@@ -43,10 +43,13 @@ WebGL viewer. Everything runs client-side.
 
 ## Updating
 
-- **Add a photo:** put it in `assets/projects/` and copy a `<figure>` block. Each
-  figure sets its own width with `--at`, which is a range of columns on a 12
-  column grid (`--at: 1 / 9` is the left two thirds). Phones ignore it and stack.
-- **Add a project:** copy a project folder, edit it, and add a figure for it to
+- **Home page robots:** each one is a `project-row` block in `index.html`. Copy
+  one to add a robot. `flip` puts the photo on the right and `tall` is for
+  portrait photos.
+- **Project page photos:** put the file in `assets/projects/` and copy a
+  `<figure>` block. `--at` is a range of columns on a 12 column grid
+  (`--at: 1 / 9` is the left two thirds). Phones ignore it and stack.
+- **Add a project:** copy a project folder, edit it, and add a row for it to
   `index.html`. Change the title, description, canonical and `og:` tags too.
 - **Videos** need a still named `<video>-still.jpg` for the poster.
 - **Link previews** use `assets/social.jpg`, 1200 by 630, on the home page.
