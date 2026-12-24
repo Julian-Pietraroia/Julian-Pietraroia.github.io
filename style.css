@@ -1,0 +1,74 @@
+/* One stylesheet for the home page and the project pages.
+   stomp-pad/, lamp-tinder/ and linkage-sim/ carry their own styles. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 17px/1.6 "Libre Caslon Text", Georgia, serif;
+  color: #1a1a1a;
+  background: #fff;
+}
+
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: #b3141b; }
+a:focus-visible { outline: 2px solid #b3141b; outline-offset: 3px; }
+
+p { margin: 0 0 16px; }
+h1, h2 { font-weight: 400; line-height: 1.15; margin: 0; }
+h1 { font-size: 36px; }
+h2 { font-size: 25px; }
+
+figure { margin: 0; }
+img, video { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; max-width: 460px; }
+
+.links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; padding: 0; list-style: none; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 24px; top: 8px; z-index: 1; padding: 4px 10px; background: #fff; }
+
+/* Home page */
+
+.lead img { height: min(62vh, 620px); object-fit: cover; object-position: 50% 78%; }
+.lead figcaption { margin: 8px 24px 0; font-size: 14px; font-style: italic; color: #555; }
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 620px);
+  gap: 24px;
+  padding: 0 24px;
+  margin: 48px 0 72px;
+}
+
+/* Photos sit on a 12 column grid. Each figure picks its own columns in the
+   HTML with --at, so the sizes are deliberate and easy to change. */
+.photos {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 72px 24px;
+  align-items: end;
+  padding: 0 24px;
+}
+.photos figure { grid-column: var(--at); }
+
+footer { border-top: 1px solid #1a1a1a; margin: 96px 24px 0; padding: 18px 0 40px; }
+
+/* Project pages */
+
+.home { padding: 22px 24px 0; margin: 0; }
+.project .split { margin: 40px 0 56px; }
+.project .meta { font-size: 15px; color: #555; margin: 10px 0 0; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  h1 { font-size: 31px; }
+  .lead img { height: 58vw; min-height: 240px; }
+  .lead figcaption { margin-inline: 16px; }
+  .split { grid-template-columns: 1fr; gap: 18px; padding: 0 16px; margin: 34px 0 52px; }
+  .photos { padding: 0 16px; row-gap: 44px; }
+  .photos figure { grid-column: 1 / -1; }
+  .photos figure.small { grid-column: 1 / 10; }
+  footer { margin: 64px 16px 0; }
+  .home { padding: 18px 16px 0; }
+}
