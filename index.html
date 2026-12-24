@@ -3,517 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Julian Pietraroia | Hardware &amp; Manufacturing Engineer</title>
-<meta name="description" content="Julian Pietraroia, hardware and manufacturing engineer. Robot grippers, teleoperation hardware, fuel cell production, and championship competition robotics. Manufacturing Engineering at UBC.">
-<meta name="author" content="Julian Pietraroia">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Julian Pietraroia | Hardware &amp; Manufacturing Engineer">
-<meta property="og:description" content="I design and manufacture things that move. Competition robots, fuel cell production lines, and hardware for robot learning.">
-<meta property="og:url" content="https://julian-pietraroia.github.io/">
-<meta name="twitter:card" content="summary">
-
+<title>Julian Pietraroia</title>
+<meta name="description" content="Julian Pietraroia designs robot hardware. Cofounder of EXP Robotics and former mechanical lead of Ten Ton Robotics, the 2025 VEX U World Champions.">
 <link rel="canonical" href="https://julian-pietraroia.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='30' fill='%23d92d20'/%3E%3Ctext x='50' y='68' font-family='Nunito,Verdana,sans-serif' font-size='50' font-weight='800' fill='%23ffffff' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
-
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julian Pietraroia">
+<meta property="og:description" content="Julian Pietraroia designs robot hardware. Cofounder of EXP Robotics and former mechanical lead of Ten Ton Robotics, the 2025 VEX U World Champions.">
+<meta property="og:url" content="https://julian-pietraroia.github.io/">
+<meta property="og:image" content="https://julian-pietraroia.github.io/assets/social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b3141b'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
-<script>
-  document.documentElement.className += ' js';
-  /* If main.js never runs, or throws before it reveals anything, drop the gate
-     so the page is readable rather than a blank grid of invisible elements. */
-  setTimeout(function () {
-    if (!document.querySelector('.reveal.is-visible')) {
-      document.documentElement.classList.remove('js');
-    }
-  }, 2500);
-</script>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<a class="skip-link" href="#main">Skip to content</a>
-
-<header class="topbar">
-  <nav class="pillnav" aria-label="Main navigation">
-    <a class="pillnav__mark" href="#top">JP</a>
-    <ul class="pillnav__list">
-      <li><a href="#work">Work</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button class="themetoggle" type="button" aria-label="Switch colour theme">
-      <svg class="themetoggle__sun" viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="4.4"/>
-        <path d="M12 1.8v3M12 19.2v3M1.8 12h3M19.2 12h3M4.8 4.8l2.1 2.1M17.1 17.1l2.1 2.1M19.2 4.8l-2.1 2.1M6.9 17.1l-2.1 2.1"/>
-      </svg>
-      <svg class="themetoggle__moon" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1z"/>
-      </svg>
-    </button>
-  </nav>
-</header>
+<figure class="lead">
+  <img src="assets/banner.jpg" srcset="assets/banner-small.jpg 1000w, assets/banner.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="Teams standing around a lit competition field in a dark, full arena" fetchpriority="high">
+  <figcaption>The field at the VEX Robotics World Championship.</figcaption>
+</figure>
 
 <main id="main">
+<div class="split">
+  <h1>Julian Pietraroia</h1>
+  <div>
+    <p>I design robot hardware. Right now that means arms, grippers and handheld data collectors at <a href="https://exp.bot">EXP Robotics</a>, the San Francisco company I cofounded with Ian Brueggeman and Matthew Zhang. We make the hardware that labs use to collect training data for robots.</p>
+    <p>Before that I led mechanical design for Ten Ton Robotics. We won the VEX U World Championship in 2025 and the Skills World Championship in 2024 and 2025.</p>
+    <ul class="links">
+      <li><a href="mailto:julianp9181@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/julian-pietraroia/">LinkedIn</a></li>
+      <li><a href="https://github.com/Julian-Pietraroia">GitHub</a></li>
+    </ul>
+  </div>
+</div>
 
-  <!-- ── HERO ────────────────────────────────────────────── -->
-  <section class="hero hero--arena" id="top">
-    <!-- Full-bleed Worlds photo behind the hero. Decorative: the alt text lives
-         on the content, and the scrim keeps white text readable on any crop. -->
-    <div class="hero__photo" aria-hidden="true">
-      <img src="assets/banner.jpg" alt="" fetchpriority="high">
-    </div>
+<div class="photos">
+  <figure style="--at: 1 / 9">
+    <a href="high-stakes/" tabindex="-1" aria-hidden="true"><img src="assets/projects/vex-ring-stacker-worlds.jpg" width="1367" height="911" alt="" loading="lazy"></a>
+    <figcaption><a href="high-stakes/">High Stakes robots, 2025.</a> They stack rings with a conveyor and shoot them with a slingshot. Ours are the two with red TNTN plates.</figcaption>
+  </figure>
+  <figure class="small" style="--at: 9 / 13">
+    <a href="high-stakes/#climber" tabindex="-1" aria-hidden="true"><img src="assets/projects/vex-climber-still.jpg" width="568" height="320" alt="" loading="lazy"></a>
+    <figcaption><a href="high-stakes/#climber">The climber.</a> It lifts the whole robot in the last few seconds of a match.</figcaption>
+  </figure>
+  <figure class="small" style="--at: 2 / 6">
+    <a href="cup-pong-turret/" tabindex="-1" aria-hidden="true"><img src="assets/projects/pingpong-turret-cad.jpg" width="981" height="735" alt="" loading="lazy"></a>
+    <figcaption><a href="cup-pong-turret/">Cup pong turret, 2026.</a> It finds a cup with a camera and shoots a ball into it.</figcaption>
+  </figure>
+  <figure style="--at: 6 / 13">
+    <a href="net-robot/" tabindex="-1" aria-hidden="true"><img src="assets/projects/vex-net-robot-match.jpg" width="1367" height="911" alt="" loading="lazy"></a>
+    <figcaption><a href="net-robot/">Expanding net robot, 2024.</a> It starts inside a 15 inch cube and unfolds a net 4 feet tall.</figcaption>
+  </figure>
+  <figure style="--at: 1 / 6">
+    <a href="line-follower/" tabindex="-1" aria-hidden="true"><img src="assets/projects/line-follower-electronics.jpg" width="1050" height="1400" alt="" loading="lazy"></a>
+    <figcaption><a href="line-follower/">Line follower, 2026.</a> Hand wired. It drives around obstacles and maps where it has been.</figcaption>
+  </figure>
+  <figure class="small" style="--at: 7 / 12">
+    <a href="combat-robot/" tabindex="-1" aria-hidden="true"><img src="assets/projects/combat-robot-cad.jpg" width="897" height="672" alt="" loading="lazy"></a>
+    <figcaption><a href="combat-robot/">1 lb combat robot, 2026.</a> A hub motor spinner in a shell of nylon, TPU, titanium and steel.</figcaption>
+  </figure>
+  <figure style="--at: 4 / 13">
+    <a href="rc-car/" tabindex="-1" aria-hidden="true"><img src="assets/projects/rc-rollcage-drawing-full.jpg" width="2048" height="1583" alt="" loading="lazy"></a>
+    <figcaption><a href="rc-car/">RC car for 20,000 units, 2025.</a> I drew the roll cage and the mould that makes it.</figcaption>
+  </figure>
+</div>
 
-    <div class="wrap hero__inner">
-      <div class="hero__lead">
-        <h1 class="hero__name reveal">Julian <em>Pietraroia</em></h1>
+<div class="split">
+  <h2>Things that run in your browser</h2>
+  <div>
+    <p><a href="stomp-pad/">Stomp Pad Studio</a> takes a photo of your snowboard and turns its graphic into a stomp pad you can 3D print.</p>
+    <p><a href="lamp-tinder/">Lamp Tinder</a> shows you lamps generated in Blender. Swipe on the ones you like and it blends them into a new one, then finds a real lamp close to it.</p>
+  </div>
+</div>
 
-        <p class="hero__disciplines reveal">
-          mechanical <span aria-hidden="true">·</span>
-          manufacturing <span aria-hidden="true">·</span>
-          robotics
-        </p>
-      </div>
-
-      <div class="hero__side">
-        <p class="hero__blurb reveal">
-          I design and manufacture things that move, then find out what breaks.
-          Competition robots, fuel cell production lines, hardware for robot
-          learning. Most of what I care about lives in the gap between a CAD model
-          and a part that actually survives.
-        </p>
-
-        <p class="hero__where reveal">
-          <span class="chip chip--live"><span class="pulse" aria-hidden="true"></span> Vancouver, BC</span>
-          <span class="chip">Manufacturing Engineering @ UBC</span>
-        </p>
-
-        <div class="hero__actions reveal">
-          <a class="btn btn--primary" href="#work">See my work</a>
-          <a class="btn" href="assets/Julian_Pietraroia_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-        </div>
-      </div>
-
-      <ul class="bubbles reveal">
-        <li><strong>4</strong><span>world championships<br>won</span></li>
-        <li><strong>200+</strong><span>data collectors<br>using my gripper</span></li>
-        <li><strong>Top 10%</strong><span>of UBC Applied<br>Science</span></li>
-        <li><strong>3.9</strong><span>GPA, Dean's<br>Honour List</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ── WORK ────────────────────────────────────────────── -->
-  <section id="work" class="section">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="badge">01</span>
-        <h2>Work</h2>
-      </div>
-
-      <div class="masonry">
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 3 / 4">
-            <video class="slide work__video" data-src="assets/projects/vex-worlds.mp4" aria-label="Ten Ton Robotics on the field at the VEX U World Championship" muted playsinline preload="none"></video>
-            <img class="slide work__img" data-src="assets/projects/vex-worlds-trophies.jpg" style="object-position: 45% 35%" alt="Both TNTN robots on the Worlds field between the three championship trophies">
-            <span class="work__tag">Competition</span>
-          </div>
-          <div class="work__caption">
-            <h3>VEX U World Championship</h3>
-            <p>I'm the mechanical lead of Ten Ton Robotics, a university VEX U team. We won the 2025 World Championship and back-to-back Skills World Championships against 300+ university teams.</p>
-            <div class="work__detail" hidden>
-              <p>I led the mechanical design of both of our robots for the 2025 season, from the first CAD sketches all the way to Worlds. We won the Tournament, the Skills Challenge and the Excellence Award, and it was our second Skills world title in a row.</p>
-              <p>We're a 14-person team. Parts are CNC machined or 3D printed, and I run FEA in Ansys on anything that has to carry real load.</p>
-              <p><a href="https://www.youtube.com/watch?v=h3ESgEM8N84" target="_blank" rel="noopener">Watch the Worlds vlog on YouTube</a></p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 16 / 9">
-            <video class="slide work__video" data-src="assets/projects/vex-over-under.mp4" muted playsinline preload="none"
-                   aria-label="The Over Under robot in the loading zone, triballs being handed in"></video>
-            <img class="slide work__img" data-src="assets/projects/vex-net-robot.jpg" alt="The expanding net robot full of triballs beside the goal">
-            <img class="slide work__img" data-src="assets/projects/vex-net-robot-match.jpg" alt="The net robot unfolded during a match">
-            <span class="work__tag">Competition</span>
-          </div>
-          <div class="work__caption">
-            <h3>Shooting &amp; Catching Robots</h3>
-            <p>Our Over Under robots. One launched triballs across the field, and my 15" robot caught them in an expanding net and delivered them to our goal.</p>
-            <div class="work__detail" hidden>
-              <p>For Over Under I was mechanical lead on the 15" robot. Our partner robot launched triballs across the field, and mine caught them in a net and pushed them into our goal.</p>
-              <p>The net starts inside the 15" x 15" x 15" size limit, and a lightweight linkage unfolds it to 4' tall and 2' wide at the start of the match. That gave us a big catching area without making the robot heavy or slow.</p>
-              <p>On the launcher, most of the work went into making every shot land in the same place: consistent feeding, compression and release.</p>
-              <p>It held up match after match, and the team won the VEX U Robotics Skills World Championship that year.</p>
-              <p><a href="https://www.youtube.com/watch?v=uBEt3Tp5TYU" target="_blank" rel="noopener">Watch the 225-point programming skills run on YouTube</a></p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 16 / 9">
-            <video class="slide work__video" data-src="assets/projects/vex-ring-stacker.mp4" aria-label="The ring stacking robot running on a High Stakes practice field" muted playsinline preload="none"></video>
-            <img class="slide work__img" data-src="assets/projects/vex-ring-stacker-worlds.jpg" alt="Both High Stakes robots on the field at the World Championship">
-            <img class="slide work__img" data-src="assets/projects/vex-ring-stacker-closeup.jpg" alt="Close-up of the 15 inch High Stakes robot at Worlds">
-            <span class="work__tag">High Stakes</span>
-          </div>
-          <div class="work__caption">
-            <h3>Ring Stacking &amp; Shooting Robot</h3>
-            <p>Our High Stakes robots could stack rings onto a goal with a conveyor and shoot them from range with a slingshot. Part of our Triple Crown at Worlds.</p>
-            <div class="work__detail" hidden>
-              <p>We built two robots that could both stack and shoot 7" rings, so we could score up close and from across the field in the same match.</p>
-              <p>The conveyor picks rings up and stacks them straight onto a goal the robot is holding, so it keeps scoring while it drives. The slingshot scores from a distance, which let us reach contested goals before the other alliance.</p>
-              <p>Fitting both onto one robot without making it heavy or fragile took most of the design time.</p>
-              <p>At the 2025 World Championship we won the Triple Crown: Tournament Champions, Skills Champions and the Excellence Award.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 16 / 9">
-            <video class="slide work__video" data-src="assets/projects/vex-climber.mp4" aria-label="The climbing robot lifted onto the High Stakes ladder" muted loop playsinline preload="none"></video>
-            <span class="work__tag">High Stakes</span>
-          </div>
-          <div class="work__caption">
-            <h3>Climbing Robot</h3>
-            <p>The High Stakes endgame is climbing the ladder in the last few seconds. The climber had to be light enough to carry all match and strong enough to lift the whole robot.</p>
-            <div class="work__detail" hidden>
-              <p>At the end of a High Stakes match, robots score by climbing the ladder in the middle of the field. Our climber had to lift the full weight of the robot, but it also rode around unused for the rest of the match.</p>
-              <p>That made it a weight trade-off. Every piece of structure I added made the climb safer and the robot slower, so I spent a lot of time working out where material was actually needed.</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Two slides: the robot running, then what is inside it -->
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 4 / 3">
-            <video class="slide work__video" data-src="assets/projects/line-follower.mp4" aria-label="The line following robot tracking a taped course and avoiding an obstacle" muted playsinline preload="none"></video>
-            <img class="slide work__img" data-src="assets/projects/line-follower-electronics.jpg"
-                 alt="Hand-wired perfboard, motor drivers and microcontroller inside the line follower's 3D printed chassis">
-            <span class="work__tag">Autonomy</span>
-          </div>
-          <div class="work__caption">
-            <h3>Line Following Robot</h3>
-            <p>A fully autonomous robot that follows a line, avoids obstacles and draws a heat map of where it's been. It fuses encoder and IMU data to keep track of its position.</p>
-            <div class="work__detail" hidden>
-              <p>I designed and built this robot from scratch: a 3D printed chassis, hand-wired perfboard, motor drivers and gearmotors with encoders.</p>
-              <p>It follows the line with IR sensors and spots obstacles with a proximity sensor. When it has to leave the line to get around something, it combines wheel encoder odometry with IMU heading to keep track of where it is, then finds its way back.</p>
-              <p>It also logs everywhere it drives and turns that into a heat map.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 4 / 3">
-            <img class="slide work__img" data-src="assets/projects/pingpong-turret-cad.jpg" alt="CAD render of the ping pong turret: webcam in the base, ball magazine and puncher above">
-            <span class="work__tag">Vision</span>
-          </div>
-          <div class="work__caption">
-            <h3>Autonomous Ping Pong Turret</h3>
-            <p>A turret that uses a camera to find a cup, works out the angle and power for the shot, and fires a ping pong ball into it from 1 to 5 m away.</p>
-            <div class="work__detail" hidden>
-              <p>The camera tracks each cup, and the turret calculates the launch angle and power for every shot.</p>
-              <p>To make shots repeatable I built a ratchet-driven puncher on a linear slide. One motor cocks it and fires it by reversing direction, so the whole firing mechanism runs on a single actuator.</p>
-              <p>Pan and tilt use DYNAMIXEL servos on a U2D2 bus with closed-loop control, so the turret stays locked on the target between shots.</p>
-              <p><a href="https://www.youtube.com/watch?v=NppV2r9gWGE" target="_blank" rel="noopener">Watch the build video on YouTube</a></p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 4 / 3">
-            <img class="slide work__img" data-src="assets/projects/combat-robot-cad.jpg" alt="CAD render of the 1 lb antweight combat robot with its spinner weapon and wedge forks">
-            <span class="work__tag">Combat</span>
-          </div>
-          <div class="work__caption">
-            <h3>1 lb Antweight Combat Robot</h3>
-            <p>A 1 lb antweight with a brushless hub-motor spinner and a 4S brushless drivetrain, armoured with carbon-fibre nylon, TPU, titanium and AR-500 steel.</p>
-            <div class="work__detail" hidden>
-              <p>I designed this 1 lb antweight around a brushless hub-motor spinner and a 4S brushless drivetrain, and sized the motors and gearing for grip on a wood floor and fast weapon spin-up.</p>
-              <p>The chassis and armour are modelled in Fusion 360. I picked carbon-fibre nylon, TPU, titanium and AR-500 steel for the parts that take hits.</p>
-              <p>Right now I'm testing high-speed ducted fans that suck the robot down onto the floor, adjusting thrust and ground clearance to get more traction and pushing power.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <!-- Square frame: the only ratio that holds portrait phone video and
-               landscape drawings without cropping either badly. The drawings are
-               padded to square on white so the pad is invisible. -->
-          <div class="work__frame" style="--ratio: 1 / 1">
-            <video class="slide work__video" data-src="assets/projects/rc-car-driving.mp4" aria-label="The custom RC car driving a hallway and hitting a ramp" muted playsinline preload="none"></video>
-            <video class="slide work__video" data-src="assets/projects/rc-car.mp4" aria-label="The custom RC car held up, showing chassis, roll cage and shell" muted playsinline preload="none"></video>
-            <img class="slide work__img" data-src="assets/projects/rc-rollcage-drawing.jpg" data-full="assets/projects/rc-rollcage-drawing-full.jpg"
-                 alt="Dimensioned third-angle engineering drawing of the RC car roll cage base, drawn by Julian Pietraroia">
-            <img class="slide work__img" data-src="assets/projects/rc-halo-mold.jpg" data-full="assets/projects/rc-halo-mold-full.jpg"
-                 alt="Engineering drawing of the injection mould for the roll cage halo, with ejector pins and a section detail">
-            <span class="work__tag">Manufacturing</span>
-          </div>
-          <div class="work__caption">
-            <h3>RC Car, Designed for 20,000 Units</h3>
-            <p>A course project where we designed an RC car and costed every part for a 20,000-unit production run. I owned the roll cage, its injection mould and the aeroshell.</p>
-            <div class="work__detail" hidden>
-              <p>Our six-person team designed an RC car with a glass-fibre chassis, a 3D printed roll cage, cast aluminium rims and a thermoformed ABS shell, then worked out how to make 20,000 of them.</p>
-              <p>Costs per part: sand-cast A356 rims at $2.50 each, an injection-moulded ABS roll cage at $3.20 on a 9:50 cycle, a vacuum-thermoformed shell at $5.65 and a printed glass-fibre chassis extension at $4.42.</p>
-              <p>I was responsible for the roll cage, its injection mould, and the aeroshell design analysis and material selection. The drawings in this card are mine: the roll cage base and the halo mould, with ejector pins and a section view.</p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 4 / 3">
-            <img class="slide work__img" data-src="assets/projects/tipping-point.jpg" alt="The Tipping Point robot carrying a mobile goal stacked with rings">
-            <img class="slide work__img" data-src="assets/projects/tipping-point-robot.jpg" alt="The Tipping Point robot on the practice field">
-            <span class="work__tag">Tipping Point</span>
-          </div>
-          <div class="work__caption">
-            <h3>Goal Lifting Robot</h3>
-            <p>5th of 20,000+ teams in Tipping Point. A 4-bar grabs mobile goals, a conveyor loads 22 rings a match, and it climbs the platform at the end.</p>
-            <div class="work__detail" hidden>
-              <p>Built for the Tipping Point season, where we placed 5th out of more than 20,000 teams.</p>
-              <p>A 4-bar grabs mobile goals quickly and holds on to them when other robots push back. I designed the ring intake and conveyor in Onshape so it could load rings onto a goal while driving, 22 rings per match. In the endgame the robot climbs onto the platform and balances it.</p>
-              <p>We were a 3-person team, and I also helped write autonomous routines that changed depending on what our opponents did.</p>
-              <p><a href="https://www.youtube.com/watch?v=1BWLpNEODvo" target="_blank" rel="noopener">Watch the Worlds reveal on YouTube</a></p>
-            </div>
-          </div>
-        </article>
-
-        <article class="work reveal">
-          <div class="work__frame" style="--ratio: 3 / 4">
-            <img class="slide work__img" data-src="assets/projects/tower-takeover-stack.jpg" alt="The block stacking robot with its tray raised beside a tower of cubes">
-            <img class="slide work__img" data-src="assets/projects/tower-takeover.jpg" alt="The block stacking robot on the BC Tournament Champion banner with its awards">
-            <span class="work__tag">Tower Takeover</span>
-          </div>
-          <div class="work__caption">
-            <h3>Block Stacking Robot</h3>
-            <p>BC Provincial Champion. A roller intake and tilting tray that sets down a stack of nine 7" cubes in one move.</p>
-            <div class="work__detail" hidden>
-              <p>My first championship robot, which won the BC Provincial Championship in Tower Takeover.</p>
-              <p>Rollers pull 7" cubes into a tray, and the tray tilts up to set a stack of nine down in one motion. I modelled it in Fusion and went through three versions, each one stacking faster and more reliably, until it scored around 27 cubes a match.</p>
-              <p>It could also place cubes in towers while still holding more.</p>
-              <p><a href="https://www.youtube.com/watch?v=WFgnJMIFATU" target="_blank" rel="noopener">Watch a 140-point driver skills run on YouTube</a></p>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── EXPERIENCE ──────────────────────────────────────── -->
-  <section id="experience" class="section section--tint">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="badge">02</span>
-        <h2>Experience</h2>
-      </div>
-
-      <ol class="timeline">
-
-        <li class="job reveal">
-          <div class="job__when"><span class="chip">Jun 2026 - Sep 2026</span></div>
-          <div class="job__card">
-            <h3>Hardware Engineer</h3>
-            <p class="job__org">Stealth Startup <span>· $85M raised · San Francisco</span></p>
-            <ul class="dots">
-              <li>Engineered and manufactured a <b>1-DOF UMI gripper</b> now used by 200+ data collectors to scalably capture robot manipulation demonstrations.</li>
-              <li>Developed a full <b>22-DOF articulating glove</b> that individually tracks every finger joint for high-fidelity hand-pose and teleoperation data.</li>
-              <li>Deployed custom 1- and 2-DOF actuated grippers across teleoperated collection stations, gathering <b>1,000 hours</b> of manipulation data.</li>
-              <li>Designed a <b>6-DOF leader arm</b> for scaled teleoperation stations, extending data collection from UMI-only demos to full-arm pose and trajectory capture.</li>
-            </ul>
-            <ul class="pills">
-              <li>Robot manipulation</li><li>Teleoperation</li><li>DFM</li><li>Rapid prototyping</li>
-            </ul>
-          </div>
-        </li>
-
-        <li class="job reveal">
-          <div class="job__when"><span class="chip">May 2024 - Aug 2025</span></div>
-          <div class="job__card">
-            <h3>Manufacturing Engineering Intern</h3>
-            <p class="job__org">cellcentric <span>· Toyota, Volvo &amp; Daimler Truck · Burnaby, BC</span></p>
-            <ul class="dots">
-              <li>Applied Lean Manufacturing to a state-of-the-art fuel cell production process, cutting cost and improving <b>cycle times by 40%</b>.</li>
-              <li>Led Value Stream Mapping to find bottlenecks and calculate process capacities, driving continuous-improvement initiatives.</li>
-              <li>Ran data and root cause analysis on production data to surface trends and predict failure points.</li>
-              <li>Built company-wide Power BI dashboards for production and budget reporting, cutting reporting time.</li>
-            </ul>
-            <ul class="pills">
-              <li>Lean</li><li>Value Stream Mapping</li><li>SPC</li><li>Power BI</li><li>Root cause analysis</li>
-            </ul>
-          </div>
-        </li>
-
-        <li class="job reveal">
-          <div class="job__when"><span class="chip">Aug 2023 - now</span></div>
-          <div class="job__card">
-            <h3>Mechanical Lead</h3>
-            <p class="job__org">Ten Ton Robotics <span>· VEX U Competitive Robotics · West Vancouver</span></p>
-            <ul class="dots">
-              <li>Won the <b>2025 VEX U World Championship</b> and back-to-back Skills World Championships against 300+ university teams, leading the mechanical design of both competition robots.</li>
-              <li>Guided a <b>14-member team</b> through the full design cycle: concept, CAD, fabrication, iteration.</li>
-              <li>Used subtractive (CNC) and additive (3D printing) manufacturing to produce unique, high-performance components.</li>
-              <li>Ran FEA in Ansys on custom parts to optimize structural integrity and performance.</li>
-            </ul>
-            <ul class="pills">
-              <li>Mechanical design</li><li>CNC</li><li>Ansys FEA</li><li>Team leadership</li>
-            </ul>
-          </div>
-        </li>
-
-      </ol>
-    </div>
-  </section>
-
-  <!-- ── EDUCATION ───────────────────────────────────────── -->
-  <section id="education" class="section">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="badge">03</span>
-        <h2>Education</h2>
-      </div>
-
-      <div class="edu reveal">
-        <div class="edu__body">
-          <h3>University of British Columbia</h3>
-          <p class="edu__degree">B.A.Sc. Manufacturing Engineering</p>
-          <ul class="stars">
-            <li>Dean's Honour List</li>
-            <li>Top 10% of the Faculty of Applied Science</li>
-          </ul>
-          <p class="edu__label">Relevant coursework</p>
-          <ul class="pills">
-            <li>Industrial Automation</li>
-            <li>Manufacturing Processes</li>
-            <li>Mechanics of Materials</li>
-            <li>Mechanical Vibrations</li>
-            <li>Engineering Measurements &amp; Instrumentation</li>
-            <li>Machine Dynamics</li>
-            <li>Software Design for Engineers</li>
-          </ul>
-        </div>
-        <ul class="edu__facts">
-          <li><strong>April 2027</strong><span>expected</span></li>
-          <li><strong>3.9</strong><span>GPA</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── SKILLS ──────────────────────────────────────────── -->
-  <section id="skills" class="section section--tint">
-    <div class="wrap">
-      <div class="section__head reveal">
-        <span class="badge">04</span>
-        <h2>Skills</h2>
-      </div>
-
-      <div class="skillwall">
-        <section class="skillcard reveal">
-          <h3>Mechanical</h3>
-          <ul class="pills">
-            <li>Robotics</li><li>Mechatronics</li><li>GD&amp;T</li><li>Design for Manufacturing</li>
-          </ul>
-        </section>
-        <section class="skillcard reveal">
-          <h3>Manufacturing</h3>
-          <ul class="pills">
-            <li>Injection Molding</li><li>Thermoforming</li><li>CAM</li><li>SPC</li><li>CNC</li><li>3D Printing</li>
-          </ul>
-        </section>
-        <section class="skillcard reveal">
-          <h3>Design &amp; CAD</h3>
-          <ul class="pills">
-            <li>SolidWorks</li><li>Onshape</li><li>Fusion 360</li><li>Siemens NX</li><li>Ansys (FEA)</li>
-          </ul>
-        </section>
-        <section class="skillcard reveal">
-          <h3>Electrical &amp; Controls</h3>
-          <ul class="pills">
-            <li>PLC</li><li>Microcontrollers</li><li>Firmware / Embedded</li><li>Control Systems (PID)</li><li>Soldering</li><li>Oscilloscope</li>
-          </ul>
-        </section>
-        <section class="skillcard reveal">
-          <h3>Software</h3>
-          <ul class="pills">
-            <li>Python</li><li>C / C++ / C#</li><li>MATLAB</li><li>Git</li><li>Ladder Logic</li><li>Minitab</li><li>Excel</li><li>LaTeX</li>
-          </ul>
-        </section>
-      </div>
-
-      <div class="awards reveal">
-        <h3 class="awards__head">Awards</h3>
-        <ul class="awards__list">
-          <li><b>2025</b> VEX Robotics World Champions</li>
-          <li><b>2025</b> VEX Robotics Excellence Award</li>
-          <li><b>2024 &amp; 2025</b> VEX Robotics Skills Challenge World Champions</li>
-          <li><b>2022</b> A.E. Coleman Leadership Award</li>
-          <li><b>2022</b> Schulich Leader Nominee</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CONTACT ─────────────────────────────────────────── -->
-  <section id="contact" class="section section--contact">
-    <div class="wrap">
-      <div class="contact reveal">
-        <h2>Let's build something</h2>
-        <p>Open to hardware, robotics, and manufacturing engineering conversations.
-           Email is the fastest way to reach me.</p>
-        <div class="contact__grid">
-          <a class="contact__card" href="mailto:julianp9181@gmail.com">
-            <span class="contact__k">Email</span>
-            <span class="contact__v">julianp9181@gmail.com</span>
-          </a>
-          <a class="contact__card" href="https://www.linkedin.com/in/julian-pietraroia" target="_blank" rel="noopener">
-            <span class="contact__k">LinkedIn</span>
-            <span class="contact__v">/in/julian-pietraroia</span>
-          </a>
-          <a class="contact__card" href="https://github.com/Julian-Pietraroia" target="_blank" rel="noopener">
-            <span class="contact__k">GitHub</span>
-            <span class="contact__v">@Julian-Pietraroia</span>
-          </a>
-          <a class="contact__card" href="assets/Julian_Pietraroia_Resume.pdf" target="_blank" rel="noopener">
-            <span class="contact__k">Resume</span>
-            <span class="contact__v">Download PDF</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="wrap footer__inner">
-      <p>© <span id="year">2026</span> Julian Pietraroia</p>
-      <p>Made with care · hosted on GitHub Pages</p>
-    </div>
-  </footer>
-
+<div class="split">
+  <h2>Other work</h2>
+  <div>
+    <p>In summer 2026 I worked at a robotics startup in San Francisco. I designed grippers, data collection devices and a glove with 22 degrees of freedom for controlling robots remotely.</p>
+    <p>From May 2024 to August 2025 I was a manufacturing engineering intern at cellcentric, the fuel cell company owned by Daimler Truck, Volvo and Toyota. I mapped the production process, found the bottlenecks and worked on getting rid of them.</p>
+    <p>Techcouver <a href="https://techcouver.com/2026/12/10/from-delta-to-silicon-valley-bc-robotics-champion-raises/">wrote about EXP</a> when we raised US$1.2 million.</p>
+  </div>
+</div>
 </main>
 
-<dialog class="lightbox" aria-label="Media viewer">
-  <button class="lightbox__close" type="button" aria-label="Close viewer">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-  </button>
-  <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous item">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4L7 12l8 8"/></svg>
-  </button>
-  <figure class="lightbox__stage"></figure>
-  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next item">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg>
-  </button>
-  <div class="lightbox__meta">
-    <h3 class="lightbox__title"></h3>
-    <div class="lightbox__desc"></div>
-    <p class="lightbox__caption"></p>
-  </div>
-</dialog>
-
-<script src="main.js"></script>
+<footer>
+    <ul class="links">
+      <li><a href="mailto:julianp9181@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/julian-pietraroia/">LinkedIn</a></li>
+      <li><a href="https://github.com/Julian-Pietraroia">GitHub</a></li>
+    </ul>
+</footer>
 </body>
 </html>
